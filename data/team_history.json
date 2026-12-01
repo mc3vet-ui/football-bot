@@ -129,7 +129,8 @@
   "Ipswich Town": [
     true,
     true,
-    true
+    true,
+    false
   ],
   "Napoli": [
     false,
@@ -697,6 +698,7 @@
     false
   ],
   "Coventry City": [
+    false,
     false,
     false
   ],

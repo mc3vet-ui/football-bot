@@ -213,5 +213,11 @@
     "incorrect": 0,
     "push": 0,
     "balance": 1050.0
+  },
+  "2026-12-01": {
+    "correct": 0,
+    "incorrect": 1,
+    "push": 0,
+    "balance": -1000.0
   }
 }

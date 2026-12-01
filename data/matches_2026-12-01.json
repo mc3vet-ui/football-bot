@@ -17,15 +17,16 @@
       "kickoff_local": "2026-12-01 23:00",
       "kickoff_hour": 23,
       "message_id": null,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": false,
       "pick": {
         "market": "spreads",
         "selection": "away",
         "line": 0.25,
         "odd": 1.82,
         "reasoning": "У Ипсвича последние прогнозы 3 из 3 были точными, а ставка на фору +0.25 дает шанс на победу или ничью, повышая вероятность выигрыша."
-      }
+      },
+      "final_score": "2:0"
     }
   ]
 }
