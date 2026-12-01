@@ -2,7 +2,8 @@
   "date": "2026-12-01",
   "generated_at": "2026-12-01T09:24:21.636132+03:00",
   "posted_batches": [
-    "morning"
+    "morning",
+    "evening"
   ],
   "matches": [
     {
@@ -16,7 +17,7 @@
       "away_ru": "Ипсвич Таун",
       "kickoff_local": "2026-12-01 23:00",
       "kickoff_hour": 23,
-      "message_id": null,
+      "message_id": 688,
       "result_checked": true,
       "correct": false,
       "pick": {
@@ -26,7 +27,8 @@
         "odd": 1.82,
         "reasoning": "У Ипсвича последние прогнозы 3 из 3 были точными, а ставка на фору +0.25 дает шанс на победу или ничью, повышая вероятность выигрыша."
       },
-      "final_score": "2:0"
+      "final_score": "2:0",
+      "has_photo": true
     }
   ]
 }
