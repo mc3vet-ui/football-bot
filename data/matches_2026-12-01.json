@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T09:24:21.636132+03:00",
+  "posted_batches": [
+    "morning"
+  ],
+  "matches": [
+    {
+      "event_id": "c7aff6bfea3ca1c4b177694977831b85",
+      "sport_key": "soccer_epl",
+      "source": "odds_api",
+      "league": "АПЛ",
+      "home": "Coventry City",
+      "away": "Ipswich Town",
+      "home_ru": "Ковентри Сити",
+      "away_ru": "Ипсвич Таун",
+      "kickoff_local": "2026-12-01 23:00",
+      "kickoff_hour": 23,
+      "message_id": null,
+      "result_checked": false,
+      "correct": null,
+      "pick": {
+        "market": "spreads",
+        "selection": "away",
+        "line": 0.25,
+        "odd": 1.82,
+        "reasoning": "У Ипсвича последние прогнозы 3 из 3 были точными, а ставка на фору +0.25 дает шанс на победу или ничью, повышая вероятность выигрыша."
+      }
+    }
+  ]
+}
