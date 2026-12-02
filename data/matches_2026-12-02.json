@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T13:19:38.548122+03:00",
+  "posted_batches": [
+    "morning"
+  ],
+  "matches": [
+    {
+      "event_id": "dc10f5ff4125d724e0fbfe7efe6d86aa",
+      "sport_key": "soccer_spain_la_liga",
+      "source": "odds_api",
+      "league": "Ла Лига",
+      "home": "Real Sociedad",
+      "away": "Real Madrid",
+      "home_ru": "Реал Сосьедад",
+      "away_ru": "Реал Мадрид",
+      "kickoff_local": "2026-12-02 21:00",
+      "kickoff_hour": 21,
+      "message_id": null,
+      "result_checked": false,
+      "correct": null,
+      "pick": {
+        "market": "spreads",
+        "selection": "home",
+        "line": 1.5,
+        "odd": 1.89,
+        "reasoning": "Прогнозируем, что Реал Сосьедад сможет удержать преимущество в пределах 1.5 гола, учитывая домашнее поле и хорошие результаты прошлых прогнозов."
+      }
+    },
+    {
+      "event_id": "836ad618789e171f7357649ce8e62b49",
+      "sport_key": "soccer_epl",
+      "source": "odds_api",
+      "league": "АПЛ",
+      "home": "Chelsea",
+      "away": "Crystal Palace",
+      "home_ru": "Челси",
+      "away_ru": "Кристал Пэлас",
+      "kickoff_local": "2026-12-02 22:30",
+      "kickoff_hour": 22,
+      "message_id": null,
+      "result_checked": false,
+      "correct": null,
+      "pick": {
+        "market": "spreads",
+        "selection": "home",
+        "line": -0.5,
+        "odd": 1.6,
+        "reasoning": "У Челси хорошие показатели и 3 из 4 прошлых прогнозов сработали, коэффициент на фору -0.5 1.6 выглядит наиболее надёжным."
+      }
+    },
+    {
+      "event_id": "4bd9a6fe4abb6774b3e8700b3dbe8d00",
+      "sport_key": "soccer_epl",
+      "source": "odds_api",
+      "league": "АПЛ",
+      "home": "Hull City",
+      "away": "Nottingham Forest",
+      "home_ru": "Халл Сити",
+      "away_ru": "Ноттингем Форест",
+      "kickoff_local": "2026-12-02 22:30",
+      "kickoff_hour": 22,
+      "message_id": null,
+      "result_checked": false,
+      "correct": null,
+      "pick": {
+        "market": "spreads",
+        "selection": "home",
+        "line": 0.5,
+        "odd": 1.84,
+        "reasoning": "Коэффициент на форту Халл Сити +0.5 (1.84) ниже, чем на победу аутсайдера, а прошлые прогнозы показывают 50% успеха для Халл Сити и 0% для Форест, что делает эту ставку более вероятной."
+      }
+    },
+    {
+      "event_id": "10abd18165c999264777913e42c9f96c",
+      "sport_key": "soccer_epl",
+      "source": "odds_api",
+      "league": "АПЛ",
+      "home": "Manchester City",
+      "away": "Leeds United",
+      "home_ru": "Манчестер Сити",
+      "away_ru": "Лидс Юнайтед",
+      "kickoff_local": "2026-12-02 22:30",
+      "kickoff_hour": 22,
+      "message_id": null,
+      "result_checked": false,
+      "correct": null,
+      "pick": {
+        "market": "totals",
+        "selection": "over",
+        "line": 2.5,
+        "odd": 1.57,
+        "reasoning": "В матчах Манчестер Сити часто выпадает более 2.5 голов, коэффициент на тотал >2.5 самый низкий, что указывает на высокую вероятность."
+      }
+    },
+    {
+      "event_id": "9629fcc970336d106d144eaa25cec853",
+      "sport_key": "soccer_epl",
+      "source": "odds_api",
+      "league": "АПЛ",
+      "home": "Liverpool",
+      "away": "Sunderland",
+      "home_ru": "Ливерпуль",
+      "away_ru": "Сандерленд",
+      "kickoff_local": "2026-12-02 22:30",
+      "kickoff_hour": 22,
+      "message_id": null,
+      "result_checked": false,
+      "correct": null,
+      "pick": {
+        "market": "totals",
+        "selection": "over",
+        "line": 2.5,
+        "odd": 1.5,
+        "reasoning": "Ливерпуль явно сильнее Сандерленда, поэтому в матче ожидается минимум три гола; ставка Over 2.5 имеет высокий шанс выигрыша."
+      }
+    },
+    {
+      "event_id": "5f5235df01a384e23ff224101ff175e1",
+      "sport_key": "soccer_epl",
+      "source": "odds_api",
+      "league": "АПЛ",
+      "home": "Brentford",
+      "away": "Arsenal",
+      "home_ru": "Брентфорд",
+      "away_ru": "Арсенал",
+      "kickoff_local": "2026-12-02 23:15",
+      "kickoff_hour": 23,
+      "message_id": null,
+      "result_checked": false,
+      "correct": null,
+      "pick": {
+        "market": "spreads",
+        "selection": "away",
+        "line": -0.5,
+        "odd": 1.92,
+        "reasoning": "Арсенал является явным фаворитом, коэффициент на фору -0.5 (1.92) выше, чем на прямую победу, что повышает вероятность выигрыша ставки."
+      }
+    },
+    {
+      "event_id": "2198fb9aab762e9e1c8c6af4113a1d31",
+      "sport_key": "soccer_epl",
+      "source": "odds_api",
+      "league": "АПЛ",
+      "home": "Aston Villa",
+      "away": "Everton",
+      "home_ru": "Астон Вилла",
+      "away_ru": "Эвертон",
+      "kickoff_local": "2026-12-02 23:15",
+      "kickoff_hour": 23,
+      "message_id": null,
+      "result_checked": false,
+      "correct": null,
+      "pick": {
+        "market": "spreads",
+        "selection": "home",
+        "line": -0.5,
+        "odd": 1.94,
+        "reasoning": "У Aston Villa хорошие показатели и 75% успеха прошлых прогнозов, а коэффициент на фору -0.5 (1.94) выглядит наиболее вероятным"
+      }
+    },
+    {
+      "event_id": "28546d4aefd5efb320c2d2ceee11b66d",
+      "sport_key": "soccer_epl",
+      "source": "odds_api",
+      "league": "АПЛ",
+      "home": "Bournemouth",
+      "away": "Brighton and Hove Albion",
+      "home_ru": "Борнмут",
+      "away_ru": "Брайтон энд Хоув Альбион",
+      "kickoff_local": "2026-12-02 23:15",
+      "kickoff_hour": 23,
+      "message_id": null,
+      "result_checked": false,
+      "correct": null,
+      "pick": {
+        "market": "spreads",
+        "selection": "home",
+        "line": 0.0,
+        "odd": 1.65,
+        "reasoning": "Борнмут имеет 4 из 5 успешных прогнозов и самая низкая коэффициент на форту 0.0 (1.65), что указывает на высокую вероятность победы хозяина."
+      }
+    },
+    {
+      "event_id": "0c405290d0f977236962e55ba90c2c04",
+      "sport_key": "soccer_epl",
+      "source": "odds_api",
+      "league": "АПЛ",
+      "home": "Newcastle United",
+      "away": "Manchester United",
+      "home_ru": "Ньюкасл Юнайтед",
+      "away_ru": "Манчестер Юнайтед",
+      "kickoff_local": "2026-12-02 23:15",
+      "kickoff_hour": 23,
+      "message_id": null,
+      "result_checked": false,
+      "correct": null,
+      "pick": {
+        "market": "spreads",
+        "selection": "away",
+        "line": 0.0,
+        "odd": 2.1,
+        "reasoning": "У Манчестер Юнайтед высокий процент успешных прогнозов и более выгодный коэффициент в форте 0.0, что дает шанс выигрыша при победе и возврат при ничье."
+      }
+    },
+    {
+      "event_id": "b8a455b28ca30fd95640228161c7c5c5",
+      "sport_key": "soccer_spain_la_liga",
+      "source": "odds_api",
+      "league": "Ла Лига",
+      "home": "Barcelona",
+      "away": "Atlético Madrid",
+      "home_ru": "Барселона",
+      "away_ru": "Атлетико Мадрид",
+      "kickoff_local": "2026-12-02 23:30",
+      "kickoff_hour": 23,
+      "message_id": null,
+      "result_checked": false,
+      "correct": null,
+      "pick": {
+        "market": "spreads",
+        "selection": "away",
+        "line": 1.5,
+        "odd": 1.87,
+        "reasoning": "У Атлетико Мадрид последние 4 прогноза были точными, а ставка на фору +1.5 дает шанс выиграть даже при небольшом поражении"
+      }
+    },
+    {
+      "event_id": "4e268555616b85f94cede3ec3c3f855c",
+      "sport_key": "soccer_usa_mls",
+      "source": "odds_api",
+      "league": "MLS",
+      "home": "New England Revolution",
+      "away": "Philadelphia Union",
+      "home_ru": "Нью-Ингленд Революшн",
+      "away_ru": "Филадельфия Юнион",
+      "kickoff_local": "2026-12-03 03:00",
+      "kickoff_hour": 3,
+      "message_id": null,
+      "result_checked": false,
+      "correct": null,
+      "pick": {
+        "market": "spreads",
+        "selection": "home",
+        "line": 0.25,
+        "odd": 1.81,
+        "reasoning": "Нью-Ингленд Революшн играет дома, коэффициент 1.81 на фору +0.25 указывает на высокую вероятность, плюс у команды 4 из 6 успешных прогнозов."
+      }
+    },
+    {
+      "event_id": "3774e9d166bf244dff3b36a77d128780",
+      "sport_key": "soccer_usa_mls",
+      "source": "odds_api",
+      "league": "MLS",
+      "home": "St. Louis City SC",
+      "away": "Los Angeles FC",
+      "home_ru": "Сент-Луис Сити СК",
+      "away_ru": "Лос-Анджелес ФК",
+      "kickoff_local": "2026-12-03 04:30",
+      "kickoff_hour": 4,
+      "message_id": null,
+      "result_checked": false,
+      "correct": null,
+      "pick": {
+        "market": "spreads",
+        "selection": "away",
+        "line": 0.0,
+        "odd": 1.85,
+        "reasoning": "Выбираем ставку на победу LAFC с форой 0.0, так как коэффициент 1.85 указывает на более высокую вероятность победы, а спред‑рынок обычно надёжнее, чем прямой исход."
+      }
+    }
+  ]
+}
