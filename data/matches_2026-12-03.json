@@ -3,7 +3,8 @@
   "generated_at": "2026-12-03T07:28:21.069920+03:00",
   "posted_batches": [
     "morning",
-    "day"
+    "day",
+    "evening"
   ],
   "matches": [
     {
@@ -40,7 +41,7 @@
       "away_ru": "Фулхэм",
       "kickoff_local": "2026-12-03 23:00",
       "kickoff_hour": 23,
-      "message_id": null,
+      "message_id": 694,
       "result_checked": false,
       "correct": null,
       "pick": {
@@ -49,7 +50,8 @@
         "line": 2.5,
         "odd": 1.87,
         "reasoning": "Тоттенхэм играет дома, но обе команды обычно не забивают много, поэтому вероятнее будет меньше 2.5 голов."
-      }
+      },
+      "has_photo": true
     }
   ]
 }
