@@ -48,6 +48,7 @@
     true,
     true,
     false,
+    true,
     true
   ],
   "Brighton and Hove Albion": [
@@ -60,7 +61,8 @@
     true,
     false,
     true,
-    false
+    false,
+    true
   ],
   "Fulham": [
     true,
@@ -95,13 +97,13 @@
   ],
   "Real Madrid": [
     true,
-    true,
     false,
     false,
     true,
     true,
     false,
-    true
+    true,
+    false
   ],
   "Málaga": [
     true,
@@ -124,7 +126,8 @@
     true,
     false,
     true,
-    true
+    true,
+    false
   ],
   "Ipswich Town": [
     true,
@@ -227,6 +230,7 @@
     true,
     true,
     true,
+    true,
     true
   ],
   "Seattle Sounders FC": [
@@ -291,11 +295,13 @@
     true,
     false,
     true,
+    true,
     true
   ],
   "Arsenal": [
     true,
     true,
+    false,
     false,
     false,
     false,
@@ -308,6 +314,7 @@
     false,
     false,
     false,
+    true,
     true
   ],
   "Rayo Vallecano": [
@@ -351,10 +358,12 @@
     true,
     false,
     true,
+    true,
     true
   ],
   "St. Louis City SC": [
     true,
+    false,
     false,
     false
   ],
@@ -560,7 +569,8 @@
     true,
     true,
     false,
-    false
+    false,
+    true
   ],
   "VfB Stuttgart": [
     false,
@@ -618,6 +628,7 @@
     false
   ],
   "Newcastle United": [
+    false,
     false,
     false
   ],
@@ -687,13 +698,15 @@
   "Brentford": [
     false,
     false,
-    true
+    true,
+    false
   ],
   "Manchester City": [
     false,
     true,
     false,
     true,
+    false,
     false,
     false
   ],
@@ -706,7 +719,8 @@
     true,
     true,
     false,
-    false
+    false,
+    true
   ],
   "RC Lens": [
     false,
@@ -777,7 +791,8 @@
     true,
     true,
     false,
-    false
+    false,
+    true
   ],
   "CF Montreal": [
     true,
@@ -842,7 +857,8 @@
     false,
     true,
     false,
-    true
+    true,
+    false
   ],
   "Portland Timbers": [
     false,
@@ -1022,6 +1038,7 @@
     true,
     true,
     true,
+    false,
     false
   ],
   "Atletico Madrid": [
@@ -1251,14 +1268,16 @@
   "Everton": [
     true,
     false,
-    false
+    false,
+    true
   ],
   "Ipswich": [
     true
   ],
   "Hull City": [
     true,
-    false
+    false,
+    true
   ],
   "Birmingham": [
     false
@@ -1403,7 +1422,8 @@
   "Nottingham Forest": [
     false,
     false,
-    false
+    false,
+    true
   ],
   "Angers": [
     true,
@@ -1513,6 +1533,7 @@
     true
   ],
   "Leeds United": [
+    false,
     false,
     false
   ],
