@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T07:28:21.069920+03:00",
+  "posted_batches": [
+    "morning"
+  ],
+  "matches": [
+    {
+      "event_id": "a6702828a0bbc145fc7bbe318f0896a5",
+      "sport_key": "soccer_usa_mls",
+      "source": "odds_api",
+      "league": "MLS",
+      "home": "San Jose Earthquakes",
+      "away": "Houston Dynamo",
+      "home_ru": "Сан-Хосе Эрквейкс",
+      "away_ru": "Хьюстон Динамо",
+      "kickoff_local": "2026-12-03 06:00",
+      "kickoff_hour": 6,
+      "message_id": 692,
+      "result_checked": false,
+      "correct": null,
+      "pick": {
+        "market": "spreads",
+        "selection": "away",
+        "line": 0.25,
+        "odd": 1.81,
+        "reasoning": "Коэффициент на форту Хьюстон +0.25 (1.81) ниже, чем на победу хозяев, и учитывая небольшую успешность прошлых прогнозов на Хьюстон, этот вариант имеет наибольшую вероятность."
+      },
+      "has_photo": true
+    },
+    {
+      "event_id": "0c1ccc010b185ada698661a21316696c",
+      "sport_key": "soccer_epl",
+      "source": "odds_api",
+      "league": "АПЛ",
+      "home": "Tottenham Hotspur",
+      "away": "Fulham",
+      "home_ru": "Тоттенхэм Хотспур",
+      "away_ru": "Фулхэм",
+      "kickoff_local": "2026-12-03 23:00",
+      "kickoff_hour": 23,
+      "message_id": null,
+      "result_checked": false,
+      "correct": null,
+      "pick": {
+        "market": "totals",
+        "selection": "under",
+        "line": 2.5,
+        "odd": 1.87,
+        "reasoning": "Тоттенхэм играет дома, но обе команды обычно не забивают много, поэтому вероятнее будет меньше 2.5 голов."
+      }
+    }
+  ]
+}
