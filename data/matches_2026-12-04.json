@@ -2,7 +2,8 @@
   "date": "2026-12-04",
   "generated_at": "2026-12-04T08:40:48.562571+03:00",
   "posted_batches": [
-    "morning"
+    "morning",
+    "evening"
   ],
   "matches": [
     {
@@ -16,7 +17,7 @@
       "away_ru": "Динамо Дрезден",
       "kickoff_local": "2026-12-04 20:30",
       "kickoff_hour": 20,
-      "message_id": null,
+      "message_id": 697,
       "result_checked": false,
       "correct": null,
       "pick": {
@@ -25,7 +26,8 @@
         "line": 0.0,
         "odd": 1.37,
         "reasoning": "Арминия Билефельд является фаворитом, коэффициент на форту 0.0 (1.37) указывает на высокую вероятность победы/ничьи, что делает эту ставку наиболее проходимой."
-      }
+      },
+      "has_photo": true
     },
     {
       "event_id": "786d9976fcd7fbf2b68f66b4e252766d",
@@ -38,7 +40,7 @@
       "away_ru": "ВФЛ Оснабрюк",
       "kickoff_local": "2026-12-04 20:30",
       "kickoff_hour": 20,
-      "message_id": null,
+      "message_id": 698,
       "result_checked": false,
       "correct": null,
       "pick": {
@@ -47,7 +49,8 @@
         "line": 3.5,
         "odd": 1.48,
         "reasoning": "Низкий коэффициент 1.48 на тотал ниже 3.5 указывает на высокую вероятность небольшого количества голов, поэтому ставка на Under 3.5 выглядит наиболее надёжной."
-      }
+      },
+      "has_photo": true
     },
     {
       "event_id": "4535d59d6670cc8342d5e6b40ce76fb4",
@@ -60,7 +63,7 @@
       "away_ru": "ШК Падерборн",
       "kickoff_local": "2026-12-04 22:30",
       "kickoff_hour": 22,
-      "message_id": null,
+      "message_id": 699,
       "result_checked": false,
       "correct": null,
       "pick": {
@@ -69,7 +72,8 @@
         "line": -2.5,
         "odd": 2.0,
         "reasoning": "Бавария явно фаворит, вероятность победы с разницей более 2.5 гола выше, коэффициент 2.0"
-      }
+      },
+      "has_photo": true
     },
     {
       "event_id": "718e58b174c7879c387377c058c4e327",
@@ -82,7 +86,7 @@
       "away_ru": "Брадфорд Сити",
       "kickoff_local": "2026-12-04 22:30",
       "kickoff_hour": 22,
-      "message_id": null,
+      "message_id": 700,
       "result_checked": false,
       "correct": null,
       "pick": {
@@ -91,7 +95,8 @@
         "line": -1.75,
         "odd": 1.92,
         "reasoning": "Брэдфорд Сити значительно сильнее, ожидаем победу с разницей минимум в два гола"
-      }
+      },
+      "has_photo": true
     },
     {
       "event_id": "7a3763ed676aa657abff78f841bb851c",
@@ -104,7 +109,7 @@
       "away_ru": "АС Рома",
       "kickoff_local": "2026-12-04 22:45",
       "kickoff_hour": 22,
-      "message_id": null,
+      "message_id": 701,
       "result_checked": false,
       "correct": null,
       "pick": {
@@ -113,7 +118,8 @@
         "line": 0.75,
         "odd": 1.99,
         "reasoning": "Рома — явный фаворит, а ставка на её фору -0.75 с коэффициентом 1.99 имеет высокую вероятность выигрыша, учитывая хорошие результаты прошлых прогнозов."
-      }
+      },
+      "has_photo": true
     },
     {
       "event_id": "2d7a5b011f0c4376e6b5ecf66eb23c38",
@@ -126,7 +132,7 @@
       "away_ru": "Пари Сен-Жермен",
       "kickoff_local": "2026-12-04 22:45",
       "kickoff_hour": 22,
-      "message_id": null,
+      "message_id": 702,
       "result_checked": false,
       "correct": null,
       "pick": {
@@ -135,7 +141,8 @@
         "line": -1.25,
         "odd": 1.89,
         "reasoning": "ПСЖ явно фаворит и часто выигрывает с разницей более одного гола, поэтому ставка на фору -1.25 имеет высокую вероятность."
-      }
+      },
+      "has_photo": true
     },
     {
       "event_id": "f7232202281c37772778e62550f1061e",
@@ -148,7 +155,7 @@
       "away_ru": "Милтон Кейнс Донс",
       "kickoff_local": "2026-12-04 22:45",
       "kickoff_hour": 22,
-      "message_id": null,
+      "message_id": 703,
       "result_checked": false,
       "correct": null,
       "pick": {
@@ -157,7 +164,8 @@
         "line": 0.25,
         "odd": 1.82,
         "reasoning": "Успешные прошлые прогнозы на MK Dons и более высокая вероятность по форте +0.25"
-      }
+      },
+      "has_photo": true
     },
     {
       "event_id": "ae879dadcd548f1a496b6751b4d85bff",
@@ -170,7 +178,7 @@
       "away_ru": "Эспаньол",
       "kickoff_local": "2026-12-04 23:00",
       "kickoff_hour": 23,
-      "message_id": null,
+      "message_id": 704,
       "result_checked": false,
       "correct": null,
       "pick": {
@@ -179,7 +187,8 @@
         "line": 0.0,
         "odd": 1.47,
         "reasoning": "Алaвес имеет хорошие показатели (2 из 2 последних прогнозов) и играет дома, коэффициент 1.47 на нулевую фору указывает на высокую вероятность не проиграть."
-      }
+      },
+      "has_photo": true
     },
     {
       "event_id": "bb7e0cbeb7030e0c954aa0aeb5d1e8ee",
@@ -192,7 +201,7 @@
       "away_ru": "Вест Хэм Юнайтед",
       "kickoff_local": "2026-12-04 23:00",
       "kickoff_hour": 23,
-      "message_id": null,
+      "message_id": 705,
       "result_checked": false,
       "correct": null,
       "pick": {
@@ -201,7 +210,8 @@
         "line": null,
         "odd": 2.9,
         "reasoning": "У Шеффилд Юнайтед 4 из 4 прошлых прогнозов сработали, коэффициент 2.9, что делает ставку на победу хозяев наиболее вероятной."
-      }
+      },
+      "has_photo": true
     }
   ]
 }
