@@ -68,6 +68,7 @@
     true,
     true,
     false,
+    true,
     true
   ],
   "Paris FC": [
@@ -810,6 +811,7 @@
     false,
     true,
     false,
+    false,
     false
   ],
   "Toronto FC": [
@@ -829,6 +831,7 @@
     true
   ],
   "San Jose Earthquakes": [
+    false,
     false,
     false,
     false,
@@ -1543,7 +1546,8 @@
   ],
   "Tottenham Hotspur": [
     true,
-    false
+    false,
+    true
   ],
   "D.C. United": [
     true,

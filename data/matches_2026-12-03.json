@@ -19,8 +19,8 @@
       "kickoff_local": "2026-12-03 06:00",
       "kickoff_hour": 6,
       "message_id": 692,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": false,
       "pick": {
         "market": "spreads",
         "selection": "away",
@@ -28,7 +28,8 @@
         "odd": 1.81,
         "reasoning": "Коэффициент на форту Хьюстон +0.25 (1.81) ниже, чем на победу хозяев, и учитывая небольшую успешность прошлых прогнозов на Хьюстон, этот вариант имеет наибольшую вероятность."
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "3:1"
     },
     {
       "event_id": "0c1ccc010b185ada698661a21316696c",
@@ -42,8 +43,8 @@
       "kickoff_local": "2026-12-03 23:00",
       "kickoff_hour": 23,
       "message_id": 694,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": true,
       "pick": {
         "market": "totals",
         "selection": "under",
@@ -51,7 +52,8 @@
         "odd": 1.87,
         "reasoning": "Тоттенхэм играет дома, но обе команды обычно не забивают много, поэтому вероятнее будет меньше 2.5 голов."
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "1:1"
     }
   ]
 }
