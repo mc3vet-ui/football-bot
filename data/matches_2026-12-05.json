@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T22:59:35.488196+03:00",
+  "posted_batches": [
+    "evening"
+  ],
+  "matches": [
+    {
+      "event_id": "c6b6807a24615bd43e74a328d9fd8789",
+      "sport_key": "soccer_germany_bundesliga2",
+      "source": "odds_api",
+      "league": "Бундеслига 2",
+      "home": "Hannover 96",
+      "away": "Hertha Berlin",
+      "home_ru": "Ганновер 96",
+      "away_ru": "Герта Берлин",
+      "kickoff_local": "2026-12-05 22:30",
+      "kickoff_hour": 22,
+      "message_id": 728,
+      "result_checked": false,
+      "correct": null,
+      "pick": {
+        "market": "spreads",
+        "selection": "away",
+        "line": -2.0,
+        "odd": 1.86,
+        "reasoning": "Hertha Berlin сильнее и, по статистике, часто выигрывает с разницей более 2 голов, поэтому ставка на -2.0 выглядит наиболее вероятной."
+      },
+      "has_photo": true
+    },
+    {
+      "event_id": "7d32e6e9bbd769e7d505467971c4d7ca",
+      "sport_key": "soccer_italy_serie_a",
+      "source": "odds_api",
+      "league": "Серия А",
+      "home": "Napoli",
+      "away": "Lecce",
+      "home_ru": "Наполи",
+      "away_ru": "Лече",
+      "kickoff_local": "2026-12-05 22:45",
+      "kickoff_hour": 22,
+      "message_id": 729,
+      "result_checked": false,
+      "correct": null,
+      "pick": {
+        "market": "spreads",
+        "selection": "home",
+        "line": -1.75,
+        "odd": 2.06,
+        "reasoning": "Napoli играет дома и явно сильнее, вероятность победы с разницей минимум в 2 гола высока, коэффициент 2.06"
+      },
+      "has_photo": true
+    },
+    {
+      "event_id": "2d7cee4a6e6a6632dd46f252c9e379f2",
+      "sport_key": "soccer_france_ligue_one",
+      "source": "odds_api",
+      "league": "Лига 1",
+      "home": "AS Monaco",
+      "away": "Angers",
+      "home_ru": "АС Монако",
+      "away_ru": "Анджер",
+      "kickoff_local": "2026-12-05 22:45",
+      "kickoff_hour": 22,
+      "message_id": 730,
+      "result_checked": false,
+      "correct": null,
+      "pick": {
+        "market": "spreads",
+        "selection": "home",
+        "line": -1.75,
+        "odd": 1.94,
+        "reasoning": "Монако играет дома и имеет более сильный состав, вероятна победа с разницей минимум в два гола, коэффициент 1.94."
+      },
+      "has_photo": true
+    },
+    {
+      "event_id": "162927041eba2297840966c6f7955053",
+      "sport_key": "soccer_france_ligue_one",
+      "source": "odds_api",
+      "league": "Лига 1",
+      "home": "RC Lens",
+      "away": "Le Havre",
+      "home_ru": "РС Лен",
+      "away_ru": "Ле-Авр",
+      "kickoff_local": "2026-12-05 22:45",
+      "kickoff_hour": 22,
+      "message_id": 731,
+      "result_checked": false,
+      "correct": null,
+      "pick": {
+        "market": "spreads",
+        "selection": "away",
+        "line": 1.5,
+        "odd": 1.82,
+        "reasoning": "Коэффициент 1.82 самый низкий, что указывает на наибольшую вероятность; фора +1.5 для Ле-Авр покрывает небольшой разрыв, делая ставку наиболее проходимой."
+      },
+      "has_photo": true
+    },
+    {
+      "event_id": "ebe354c9e9e99226e30939d97baeca99",
+      "sport_key": "soccer_france_ligue_one",
+      "source": "odds_api",
+      "league": "Лига 1",
+      "home": "Paris FC",
+      "away": "Le Mans FC",
+      "home_ru": "Пари ФК",
+      "away_ru": "Ле Манс ФК",
+      "kickoff_local": "2026-12-05 22:45",
+      "kickoff_hour": 22,
+      "message_id": 732,
+      "result_checked": false,
+      "correct": null,
+      "pick": {
+        "market": "h2h",
+        "selection": "home",
+        "line": null,
+        "odd": 1.48,
+        "reasoning": "Пари ФК — явный фаворит с коэффициентом 1.48 и 5 из 5 успешных прогнозов, поэтому ставка на победу хозяина наиболее вероятна."
+      },
+      "has_photo": true
+    },
+    {
+      "event_id": "219b1f7a6a968c14cb9777d7b994cdb9",
+      "sport_key": "soccer_france_ligue_one",
+      "source": "odds_api",
+      "league": "Лига 1",
+      "home": "Strasbourg",
+      "away": "Lorient",
+      "home_ru": "Страсбург",
+      "away_ru": "Лориан",
+      "kickoff_local": "2026-12-05 22:45",
+      "kickoff_hour": 22,
+      "message_id": 733,
+      "result_checked": false,
+      "correct": null,
+      "pick": {
+        "market": "spreads",
+        "selection": "home",
+        "line": -0.5,
+        "odd": 2.08,
+        "reasoning": "Страсбург играет дома и является фаворитом (коэффициент 2.07), а ставка на форту -0.5 с коэффициентом 2.08 предлагает лучший риск/возврат, учитывая более высокую точность прошлых прогнозов для Страсбурга."
+      },
+      "has_photo": true
+    },
+    {
+      "event_id": "0914c4bf6d6a0d17ddd946b34b4e8912",
+      "sport_key": "soccer_epl",
+      "source": "odds_api",
+      "league": "АПЛ",
+      "home": "Brentford",
+      "away": "Manchester City",
+      "home_ru": "Брентфорд",
+      "away_ru": "Манчестер Сити",
+      "kickoff_local": "2026-12-05 23:00",
+      "kickoff_hour": 23,
+      "message_id": 734,
+      "result_checked": false,
+      "correct": null,
+      "pick": {
+        "market": "spreads",
+        "selection": "away",
+        "line": -0.5,
+        "odd": 2.03,
+        "reasoning": "Манчестер Сити явный фаворит, их шанс победы высок, а ставка с форой -0.5 (победа с разницей минимум в один гол) имеет коэффициент 2.03, что делает её более вероятной, чем простая победа без форы."
+      },
+      "has_photo": true
+    },
+    {
+      "event_id": "a6378d2226c38068085412dcfe6ed2c9",
+      "sport_key": "soccer_spain_la_liga",
+      "source": "odds_api",
+      "league": "Ла Лига",
+      "home": "Barcelona",
+      "away": "Celta Vigo",
+      "home_ru": "Барселона",
+      "away_ru": "Селта Виго",
+      "kickoff_local": "2026-12-05 23:00",
+      "kickoff_hour": 23,
+      "message_id": 735,
+      "result_checked": false,
+      "correct": null,
+      "pick": {
+        "market": "spreads",
+        "selection": "home",
+        "line": -2.0,
+        "odd": 1.98,
+        "reasoning": "Барселона играет дома, сильнее Селты, вероятен победный разрыв более 2 мячей, коэффициент 1.98"
+      },
+      "has_photo": true
+    },
+    {
+      "event_id": "6bab2818e4b7fcf988919fd80b87177b",
+      "sport_key": "soccer_fa_cup",
+      "source": "odds_api",
+      "league": "Кубок Англии",
+      "home": "Barrow AFC",
+      "away": "Kidderminster Harriers FC",
+      "home_ru": "Барроу AFC",
+      "away_ru": "Киддерминстер Харрирз FC",
+      "kickoff_local": "2026-12-05 23:00",
+      "kickoff_hour": 23,
+      "message_id": 736,
+      "result_checked": false,
+      "correct": null,
+      "pick": {
+        "market": "totals",
+        "selection": "over",
+        "line": 2.5,
+        "odd": 1.85,
+        "reasoning": "Коэффициент на тотал более 2.5 (1.85) выше, чем на тотал менее 2.5, что указывает на большую вероятность события; рынки тоталов обычно надёжнее, чем ставка на ничью."
+      },
+      "has_photo": true
+    },
+    {
+      "event_id": "2ab570f5cffd0f72dfec0d95be772513",
+      "sport_key": "soccer_usa_mls",
+      "source": "odds_api",
+      "league": "MLS",
+      "home": "New England Revolution",
+      "away": "Columbus Crew SC",
+      "home_ru": "Нью-Ингленд Революшн",
+      "away_ru": "Коламбус Крю СК",
+      "kickoff_local": "2026-12-06 03:30",
+      "kickoff_hour": 3,
+      "message_id": 737,
+      "result_checked": false,
+      "correct": null,
+      "pick": {
+        "market": "spreads",
+        "selection": "away",
+        "line": 0.0,
+        "odd": 2.07,
+        "reasoning": "Коламбус Крю СК имеет 100% успешных прогнозов и более высокие коэффициенты, что указывает на большую ценность ставки на их победу по форe 0.0."
+      },
+      "has_photo": true
+    }
+  ]
+}
