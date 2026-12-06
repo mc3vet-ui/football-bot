@@ -17,8 +17,8 @@
       "kickoff_local": "2026-12-05 22:30",
       "kickoff_hour": 22,
       "message_id": 728,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": false,
       "pick": {
         "market": "spreads",
         "selection": "away",
@@ -26,7 +26,8 @@
         "odd": 1.86,
         "reasoning": "Hertha Berlin сильнее и, по статистике, часто выигрывает с разницей более 2 голов, поэтому ставка на -2.0 выглядит наиболее вероятной."
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "3:3"
     },
     {
       "event_id": "7d32e6e9bbd769e7d505467971c4d7ca",
@@ -40,8 +41,8 @@
       "kickoff_local": "2026-12-05 22:45",
       "kickoff_hour": 22,
       "message_id": 729,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": false,
       "pick": {
         "market": "spreads",
         "selection": "home",
@@ -49,7 +50,8 @@
         "odd": 2.06,
         "reasoning": "Napoli играет дома и явно сильнее, вероятность победы с разницей минимум в 2 гола высока, коэффициент 2.06"
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "0:1"
     },
     {
       "event_id": "2d7cee4a6e6a6632dd46f252c9e379f2",
@@ -63,8 +65,8 @@
       "kickoff_local": "2026-12-05 22:45",
       "kickoff_hour": 22,
       "message_id": 730,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": false,
       "pick": {
         "market": "spreads",
         "selection": "home",
@@ -72,7 +74,8 @@
         "odd": 1.94,
         "reasoning": "Монако играет дома и имеет более сильный состав, вероятна победа с разницей минимум в два гола, коэффициент 1.94."
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "2:1"
     },
     {
       "event_id": "162927041eba2297840966c6f7955053",
@@ -86,8 +89,8 @@
       "kickoff_local": "2026-12-05 22:45",
       "kickoff_hour": 22,
       "message_id": 731,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": true,
       "pick": {
         "market": "spreads",
         "selection": "away",
@@ -95,7 +98,8 @@
         "odd": 1.82,
         "reasoning": "Коэффициент 1.82 самый низкий, что указывает на наибольшую вероятность; фора +1.5 для Ле-Авр покрывает небольшой разрыв, делая ставку наиболее проходимой."
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "0:1"
     },
     {
       "event_id": "ebe354c9e9e99226e30939d97baeca99",
@@ -109,8 +113,8 @@
       "kickoff_local": "2026-12-05 22:45",
       "kickoff_hour": 22,
       "message_id": 732,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": false,
       "pick": {
         "market": "h2h",
         "selection": "home",
@@ -118,7 +122,8 @@
         "odd": 1.48,
         "reasoning": "Пари ФК — явный фаворит с коэффициентом 1.48 и 5 из 5 успешных прогнозов, поэтому ставка на победу хозяина наиболее вероятна."
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "0:0"
     },
     {
       "event_id": "219b1f7a6a968c14cb9777d7b994cdb9",
@@ -132,8 +137,8 @@
       "kickoff_local": "2026-12-05 22:45",
       "kickoff_hour": 22,
       "message_id": 733,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": false,
       "pick": {
         "market": "spreads",
         "selection": "home",
@@ -141,7 +146,8 @@
         "odd": 2.08,
         "reasoning": "Страсбург играет дома и является фаворитом (коэффициент 2.07), а ставка на форту -0.5 с коэффициентом 2.08 предлагает лучший риск/возврат, учитывая более высокую точность прошлых прогнозов для Страсбурга."
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "0:2"
     },
     {
       "event_id": "0914c4bf6d6a0d17ddd946b34b4e8912",
@@ -155,8 +161,8 @@
       "kickoff_local": "2026-12-05 23:00",
       "kickoff_hour": 23,
       "message_id": 734,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": false,
       "pick": {
         "market": "spreads",
         "selection": "away",
@@ -164,7 +170,8 @@
         "odd": 2.03,
         "reasoning": "Манчестер Сити явный фаворит, их шанс победы высок, а ставка с форой -0.5 (победа с разницей минимум в один гол) имеет коэффициент 2.03, что делает её более вероятной, чем простая победа без форы."
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "1:1"
     },
     {
       "event_id": "a6378d2226c38068085412dcfe6ed2c9",
@@ -178,8 +185,8 @@
       "kickoff_local": "2026-12-05 23:00",
       "kickoff_hour": 23,
       "message_id": 735,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": true,
       "pick": {
         "market": "spreads",
         "selection": "home",
@@ -187,7 +194,8 @@
         "odd": 1.98,
         "reasoning": "Барселона играет дома, сильнее Селты, вероятен победный разрыв более 2 мячей, коэффициент 1.98"
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "4:1"
     },
     {
       "event_id": "6bab2818e4b7fcf988919fd80b87177b",
@@ -201,8 +209,8 @@
       "kickoff_local": "2026-12-05 23:00",
       "kickoff_hour": 23,
       "message_id": 736,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": true,
       "pick": {
         "market": "totals",
         "selection": "over",
@@ -210,7 +218,8 @@
         "odd": 1.85,
         "reasoning": "Коэффициент на тотал более 2.5 (1.85) выше, чем на тотал менее 2.5, что указывает на большую вероятность события; рынки тоталов обычно надёжнее, чем ставка на ничью."
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "3:3"
     },
     {
       "event_id": "2ab570f5cffd0f72dfec0d95be772513",
@@ -224,8 +233,8 @@
       "kickoff_local": "2026-12-06 03:30",
       "kickoff_hour": 3,
       "message_id": 737,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": false,
       "pick": {
         "market": "spreads",
         "selection": "away",
@@ -233,7 +242,8 @@
         "odd": 2.07,
         "reasoning": "Коламбус Крю СК имеет 100% успешных прогнозов и более высокие коэффициенты, что указывает на большую ценность ставки на их победу по форe 0.0."
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "2:1"
     }
   ]
 }

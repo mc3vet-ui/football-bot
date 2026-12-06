@@ -42,6 +42,7 @@
     true,
     false,
     true,
+    false,
     false
   ],
   "Chelsea": [
@@ -76,7 +77,8 @@
     true,
     true,
     true,
-    true
+    true,
+    false
   ],
   "Nice": [
     true,
@@ -120,6 +122,7 @@
   "Le Mans FC": [
     true,
     true,
+    false,
     false
   ],
   "Manchester United": [
@@ -137,14 +140,14 @@
     false
   ],
   "Napoli": [
-    false,
     true,
     true,
     false,
     true,
     false,
     true,
-    true
+    true,
+    false
   ],
   "Como": [
     false,
@@ -195,7 +198,8 @@
     false,
     false,
     false,
-    true
+    true,
+    false
   ],
   "Marseille": [
     false,
@@ -257,6 +261,7 @@
     false,
     true,
     true,
+    false,
     false
   ],
   "AS Roma": [
@@ -318,6 +323,7 @@
     false,
     false,
     true,
+    true,
     true
   ],
   "Rayo Vallecano": [
@@ -342,7 +348,8 @@
     false,
     true,
     true,
-    false
+    false,
+    true
   ],
   "Athletic Bilbao": [
     true,
@@ -353,7 +360,8 @@
   "Columbus Crew SC": [
     true,
     true,
-    true
+    true,
+    false
   ],
   "New England Revolution": [
     true,
@@ -362,7 +370,8 @@
     false,
     true,
     true,
-    true
+    true,
+    false
   ],
   "St. Louis City SC": [
     true,
@@ -707,6 +716,7 @@
     false,
     false,
     true,
+    false,
     false
   ],
   "Manchester City": [
@@ -714,6 +724,7 @@
     true,
     false,
     true,
+    false,
     false,
     false,
     false
@@ -733,12 +744,14 @@
   "RC Lens": [
     false,
     false,
+    true,
     true
   ],
   "Lorient": [
     false,
     false,
     true,
+    false,
     false
   ],
   "Real Racing Club de Santander": [
@@ -768,7 +781,8 @@
   "Le Havre": [
     false,
     true,
-    false
+    false,
+    true
   ],
   "Brest": [
     false,
@@ -926,6 +940,7 @@
     true,
     false,
     true,
+    false,
     false
   ],
   "Sheffield Utd": [
@@ -1440,7 +1455,8 @@
   "Angers": [
     true,
     false,
-    true
+    true,
+    false
   ],
   "Toulouse": [
     true,
@@ -1719,7 +1735,8 @@
     false
   ],
   "Barrow AFC": [
-    false
+    false,
+    true
   ],
   "Boreham Wood FC": [
     false
@@ -1765,7 +1782,8 @@
     false
   ],
   "Kidderminster Harriers FC": [
-    false
+    false,
+    true
   ],
   "Doncaster Rovers": [
     false
@@ -1875,5 +1893,8 @@
   ],
   "Wimborne Town FC": [
     true
+  ],
+  "Hertha Berlin": [
+    false
   ]
 }
