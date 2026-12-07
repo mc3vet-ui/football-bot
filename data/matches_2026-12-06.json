@@ -34,8 +34,8 @@
       "kickoff_local": "2026-12-06 22:45",
       "kickoff_hour": 22,
       "message_id": 742,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": false,
       "pick": {
         "market": "spreads",
         "selection": "home",
@@ -43,7 +43,8 @@
         "odd": 1.9,
         "reasoning": "Милан играет дома и имеет более высокие шансы выиграть с разницей минимум в 2 гола, что отражено в коэффициенте 1.9."
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "1:0"
     },
     {
       "event_id": "2c07c0c3ca22cd045e140f4054b91323",
@@ -57,8 +58,8 @@
       "kickoff_local": "2026-12-06 22:45",
       "kickoff_hour": 22,
       "message_id": 743,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": true,
       "pick": {
         "market": "spreads",
         "selection": "home",
@@ -66,7 +67,8 @@
         "odd": 1.85,
         "reasoning": "Марсель играет дома, имеет более высокий процент успешных прогнозов и небольшую фору -0.25, что делает ставку наиболее вероятной"
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "1:0"
     },
     {
       "event_id": "24d5861f7f820bd4e070deaaa063fac9",
@@ -80,8 +82,8 @@
       "kickoff_local": "2026-12-06 23:00",
       "kickoff_hour": 23,
       "message_id": 744,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": false,
       "pick": {
         "market": "spreads",
         "selection": "home",
@@ -89,7 +91,8 @@
         "odd": 2.54,
         "reasoning": "У Атлетико Мадрид сильный домашний форвард, последние прогнозы на команду 5/5, коэффициент на фору -1.5 приемлемый"
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "5:6"
     },
     {
       "event_id": "95622484947c0af81949b13e0eef6326",
@@ -103,8 +106,8 @@
       "kickoff_local": "2026-12-06 23:30",
       "kickoff_hour": 23,
       "message_id": 745,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": true,
       "pick": {
         "market": "spreads",
         "selection": "away",
@@ -112,7 +115,8 @@
         "odd": 1.85,
         "reasoning": "Коэффициент на фору St. Louis City SC +0.5 самый низкий (1.85), что указывает на наибольшую вероятность, а спреды обычно надёжнее, чем тоталы."
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "0:2"
     },
     {
       "event_id": "347e24149335b30b21e64e3e81d3a23e",
@@ -126,8 +130,8 @@
       "kickoff_local": "2026-12-07 02:30",
       "kickoff_hour": 2,
       "message_id": 746,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": true,
       "pick": {
         "market": "h2h",
         "selection": "home",
@@ -135,7 +139,8 @@
         "odd": 1.39,
         "reasoning": "Ванкувер Является явным фаворитом с коэффициентом 1.39 и исторически более успешными прогнозами, поэтому ставка на их победу наиболее вероятна."
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "4:2"
     }
   ]
 }
