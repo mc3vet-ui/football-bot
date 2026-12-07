@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T19:31:59.221575+03:00",
+  "posted_batches": [
+    "evening"
+  ],
+  "matches": [
+    {
+      "event_id": "b179b898dfd55412a2e75dfe42752adc",
+      "sport_key": "soccer_italy_serie_a",
+      "source": "odds_api",
+      "league": "Серия А",
+      "home": "Venezia",
+      "away": "Sassuolo",
+      "home_ru": "Венеция",
+      "away_ru": "Сассуоло",
+      "kickoff_local": "2026-12-07 20:30",
+      "kickoff_hour": 20,
+      "message_id": 750,
+      "result_checked": false,
+      "correct": null,
+      "pick": {
+        "market": "spreads",
+        "selection": "home",
+        "line": -0.25,
+        "odd": 2.06,
+        "reasoning": "Венеция играет дома, у неё 100% успешных прогнозов, а коэффициент на фору -0.25 (2.06) лучше, чем на победу, что делает эту ставку наиболее надёжной."
+      },
+      "has_photo": true
+    },
+    {
+      "event_id": "65dc4828cb292f311e5252ec86277cf3",
+      "sport_key": "soccer_fa_cup",
+      "source": "odds_api",
+      "league": "Кубок Англии",
+      "home": "Guiseley AFC",
+      "away": "Notts County FC",
+      "home_ru": "Гайзли AFC",
+      "away_ru": "Ноттс Каунти FC",
+      "kickoff_local": "2026-12-07 22:30",
+      "kickoff_hour": 22,
+      "message_id": 751,
+      "result_checked": false,
+      "correct": null,
+      "pick": {
+        "market": "spreads",
+        "selection": "away",
+        "line": -1.5,
+        "odd": 2.29,
+        "reasoning": "Ноттс Каунти – явный фаворит, их победа с разницей более 1.5 гола имеет высокий шанс, а в прошлых прогнозах команда показывала 100% точность."
+      },
+      "has_photo": true
+    },
+    {
+      "event_id": "e14f8c52d44db0f33abb0c108145fb09",
+      "sport_key": "soccer_italy_serie_a",
+      "source": "odds_api",
+      "league": "Серия А",
+      "home": "Fiorentina",
+      "away": "Cagliari",
+      "home_ru": "Фиорентина",
+      "away_ru": "Кальяри",
+      "kickoff_local": "2026-12-07 22:45",
+      "kickoff_hour": 22,
+      "message_id": 752,
+      "result_checked": false,
+      "correct": null,
+      "pick": {
+        "market": "spreads",
+        "selection": "home",
+        "line": -0.75,
+        "odd": 1.93,
+        "reasoning": "Фиорентина играет дома и является явным фаворитом, коэффициент на форту -0.75 (победа с разницей минимум в один гол) выглядит наиболее вероятным исходом."
+      },
+      "has_photo": true
+    },
+    {
+      "event_id": "dce7c3c907eb304c1884dc9f87ecda2f",
+      "sport_key": "soccer_spain_la_liga",
+      "source": "odds_api",
+      "league": "Ла Лига",
+      "home": "Sevilla",
+      "away": "Málaga",
+      "home_ru": "Севилья",
+      "away_ru": "Малага",
+      "kickoff_local": "2026-12-07 23:00",
+      "kickoff_hour": 23,
+      "message_id": 753,
+      "result_checked": false,
+      "correct": null,
+      "pick": {
+        "market": "h2h",
+        "selection": "home",
+        "line": null,
+        "odd": 1.4,
+        "reasoning": "С учётом хорошей статистики прогнозов на Севилью и её статуса фаворита, победа дома наиболее вероятна."
+      },
+      "has_photo": true
+    }
+  ]
+}
