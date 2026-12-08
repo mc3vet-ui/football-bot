@@ -17,8 +17,8 @@
       "kickoff_local": "2026-12-07 20:30",
       "kickoff_hour": 20,
       "message_id": 750,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": true,
       "pick": {
         "market": "spreads",
         "selection": "home",
@@ -26,7 +26,8 @@
         "odd": 2.06,
         "reasoning": "Венеция играет дома, у неё 100% успешных прогнозов, а коэффициент на фору -0.25 (2.06) лучше, чем на победу, что делает эту ставку наиболее надёжной."
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "2:1"
     },
     {
       "event_id": "65dc4828cb292f311e5252ec86277cf3",
@@ -40,8 +41,8 @@
       "kickoff_local": "2026-12-07 22:30",
       "kickoff_hour": 22,
       "message_id": 751,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": true,
       "pick": {
         "market": "spreads",
         "selection": "away",
@@ -49,7 +50,8 @@
         "odd": 2.29,
         "reasoning": "Ноттс Каунти – явный фаворит, их победа с разницей более 1.5 гола имеет высокий шанс, а в прошлых прогнозах команда показывала 100% точность."
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "2:4"
     },
     {
       "event_id": "e14f8c52d44db0f33abb0c108145fb09",
@@ -63,8 +65,8 @@
       "kickoff_local": "2026-12-07 22:45",
       "kickoff_hour": 22,
       "message_id": 752,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": true,
       "pick": {
         "market": "spreads",
         "selection": "home",
@@ -72,7 +74,8 @@
         "odd": 1.93,
         "reasoning": "Фиорентина играет дома и является явным фаворитом, коэффициент на форту -0.75 (победа с разницей минимум в один гол) выглядит наиболее вероятным исходом."
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "3:1"
     },
     {
       "event_id": "dce7c3c907eb304c1884dc9f87ecda2f",
@@ -86,8 +89,8 @@
       "kickoff_local": "2026-12-07 23:00",
       "kickoff_hour": 23,
       "message_id": 753,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": true,
       "pick": {
         "market": "h2h",
         "selection": "home",
@@ -95,7 +98,8 @@
         "odd": 1.4,
         "reasoning": "С учётом хорошей статистики прогнозов на Севилью и её статуса фаворита, победа дома наиболее вероятна."
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "6:1"
     }
   ]
 }
