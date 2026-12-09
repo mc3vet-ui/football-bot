@@ -17,15 +17,16 @@
       "kickoff_local": "2026-12-08 20:45",
       "kickoff_hour": 20,
       "message_id": null,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": false,
       "pick": {
         "market": "spreads",
         "selection": "away",
         "line": 0.5,
         "odd": 1.64,
         "reasoning": "Самый низкий коэффициент у форы Feyenoord +0.5 (1.64), что указывает на наибольшую вероятность, плюс обе команды имели 100% успех в прошлых прогнозах."
-      }
+      },
+      "final_score": "3:2"
     },
     {
       "event_id": "0e4ac9baa85b97d437b08b2f6a66e633",
@@ -39,15 +40,16 @@
       "kickoff_local": "2026-12-08 20:45",
       "kickoff_hour": 20,
       "message_id": null,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": false,
       "pick": {
         "market": "spreads",
         "selection": "home",
         "line": -2.5,
         "odd": 2.12,
         "reasoning": "Вильярреал играет дома и имеет сильный атакующий состав, коэффициент на фору -2.5 высокий, что указывает на уверенную победу с разницей более двух мячей."
-      }
+      },
+      "final_score": "4:2"
     },
     {
       "event_id": "efdccc2a1cc95b14be2d59c1097e90e4",
@@ -61,15 +63,16 @@
       "kickoff_local": "2026-12-08 22:45",
       "kickoff_hour": 22,
       "message_id": null,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": false,
       "pick": {
         "market": "h2h",
         "selection": "away",
         "line": null,
         "odd": 2.1,
         "reasoning": "Норвич Сити имеет 100% успех в прошлых прогнозах и является фаворитом с коэффициентом 2.1, что делает ставку на их победу наиболее вероятной."
-      }
+      },
+      "final_score": "2:2"
     },
     {
       "event_id": "eb5f38fa6074b27a098b8c534dba4347",
@@ -83,15 +86,16 @@
       "kickoff_local": "2026-12-08 22:45",
       "kickoff_hour": 22,
       "message_id": null,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": true,
       "pick": {
         "market": "totals",
         "selection": "over",
         "line": 2.5,
         "odd": 1.61,
         "reasoning": "Обе команды способны забить, а коэффициент на тотал более 2.5 (1.61) подразумевает вероятность около 62 %, что выше, чем у остальных вариантов."
-      }
+      },
+      "final_score": "1:2"
     },
     {
       "event_id": "cfcc80c16b9b15c3e694cf8468b177b0",
@@ -105,15 +109,16 @@
       "kickoff_local": "2026-12-08 22:45",
       "kickoff_hour": 22,
       "message_id": null,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": true,
       "pick": {
         "market": "totals",
         "selection": "under",
         "line": 3.5,
         "odd": 1.62,
         "reasoning": "Низкий тотал 3.5 имеет наименьший коэффициент (1.62), что указывает на высокую вероятность того, что обе команды не наберут более трех голов совместно."
-      }
+      },
+      "final_score": "1:1"
     },
     {
       "event_id": "2015587e6e21c65fdda2bdf16ffe276b",
@@ -127,15 +132,16 @@
       "kickoff_local": "2026-12-08 22:45",
       "kickoff_hour": 22,
       "message_id": null,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": false,
       "pick": {
         "market": "spreads",
         "selection": "away",
         "line": 1.0,
         "odd": 1.59,
         "reasoning": "Чарльтон +1.0 имеет наименьший коэффициент (1.59) и подразумевает высокую вероятность, что команда не проиграет более чем в одну шайбу, что делает ставку надёжной"
-      }
+      },
+      "final_score": "2:0"
     },
     {
       "event_id": "3b759854643eef665dffbb113e1cd755",
@@ -149,15 +155,16 @@
       "kickoff_local": "2026-12-08 22:45",
       "kickoff_hour": 22,
       "message_id": null,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": true,
       "pick": {
         "market": "totals",
         "selection": "over",
         "line": 2.5,
         "odd": 1.74,
         "reasoning": "Учитывая высокий процент успешных прогнозов на Шеффилд Юнайтед и небольшой разрыв коэффициентов, более вероятен тотал больше 2.5"
-      }
+      },
+      "final_score": "2:2"
     },
     {
       "event_id": "e3164a93436757388aeb19b97fe7a967",
@@ -171,15 +178,16 @@
       "kickoff_local": "2026-12-08 22:45",
       "kickoff_hour": 22,
       "message_id": null,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": true,
       "pick": {
         "market": "totals",
         "selection": "under",
         "line": 2.5,
         "odd": 1.85,
         "reasoning": "Коэффициент на тотал меньше 2.5 (1.85) выше, чем у остальных вариантов, что указывает на большую вероятность; обе команды могут играть осторожно, поэтому эта ставка выглядит наиболее надёжной."
-      }
+      },
+      "final_score": "0:1"
     },
     {
       "event_id": "9aeb221243f84003c1857479e76c7c09",
@@ -193,7 +201,7 @@
       "kickoff_local": "2026-12-08 23:00",
       "kickoff_hour": 23,
       "message_id": null,
-      "result_checked": false,
+      "result_checked": true,
       "correct": null,
       "pick": {
         "market": "spreads",
@@ -201,7 +209,8 @@
         "line": 0.0,
         "odd": 1.97,
         "reasoning": "Успешный прошлый прогноз на Галатасарай и более надёжный рынок фор — двойной шанс на победу гостя с коэффициентом 1.97."
-      }
+      },
+      "final_score": "3:3"
     },
     {
       "event_id": "c9c3058395e023c35505d79c505f7c23",
@@ -215,15 +224,16 @@
       "kickoff_local": "2026-12-08 23:00",
       "kickoff_hour": 23,
       "message_id": null,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": true,
       "pick": {
         "market": "totals",
         "selection": "under",
         "line": 3.5,
         "odd": 1.76,
         "reasoning": "Низкие коэффициенты на тотал <3.5 и сильная оборона Ромы указывают на малое количество голов."
-      }
+      },
+      "final_score": "0:0"
     },
     {
       "event_id": "c37eddcccf96c6e365db48d92361243e",
@@ -237,15 +247,16 @@
       "kickoff_local": "2026-12-08 23:00",
       "kickoff_hour": 23,
       "message_id": null,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": true,
       "pick": {
         "market": "spreads",
         "selection": "home",
         "line": 0.5,
         "odd": 1.9,
         "reasoning": "У Aston Villa хорошая статистика прогнозов (4 из 5) и домашнее поле, а фора +0.5 дает шанс на победу или ничью, что выглядит наиболее вероятным."
-      }
+      },
+      "final_score": "1:1"
     },
     {
       "event_id": "2f13c5da1a2d2a94e4ceb59feca66992",
@@ -259,15 +270,16 @@
       "kickoff_local": "2026-12-08 23:00",
       "kickoff_hour": 23,
       "message_id": null,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": false,
       "pick": {
         "market": "totals",
         "selection": "over",
         "line": 3.5,
         "odd": 1.7,
         "reasoning": "Тотал матча более 3.5 имеет самый высокий implied probability (коэффициент 1.7) и учитывает атакующий стиль обеих команд, поэтому выглядит наиболее вероятным вариантом."
-      }
+      },
+      "final_score": "2:1"
     },
     {
       "event_id": "87632464088d5ba058a6778feb2dc1a7",
@@ -281,15 +293,16 @@
       "kickoff_local": "2026-12-08 23:00",
       "kickoff_hour": 23,
       "message_id": null,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": false,
       "pick": {
         "market": "spreads",
         "selection": "home",
         "line": -2.5,
         "odd": 1.95,
         "reasoning": "Бавария играет дома против слабой Славии, ожидается победа с разницей более 2 мячей, коэффициент 1.95."
-      }
+      },
+      "final_score": "3:5"
     },
     {
       "event_id": "be2b45def43d95fa2344420b4290e22c",
@@ -303,15 +316,16 @@
       "kickoff_local": "2026-12-08 23:00",
       "kickoff_hour": 23,
       "message_id": null,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": true,
       "pick": {
         "market": "spreads",
         "selection": "home",
         "line": -0.5,
         "odd": 1.76,
         "reasoning": "Наполи играют дома, являются явным фаворитом, коэффициент на победу и форту -0.5 почти одинаковы, а наша статистика показывает высокую точность прогнозов на фаворита"
-      }
+      },
+      "final_score": "2:1"
     },
     {
       "event_id": "afc6d69dfe736e86d3cab235f91c2c27",
@@ -325,15 +339,16 @@
       "kickoff_local": "2026-12-08 23:00",
       "kickoff_hour": 23,
       "message_id": null,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": false,
       "pick": {
         "market": "spreads",
         "selection": "home",
         "line": -0.5,
         "odd": 1.93,
         "reasoning": "Фаворит дома с форой -0.5, коэффициент 1.93 и хорошие результаты прогнозов на Манчестер Юнайтед"
-      }
+      },
+      "final_score": "1:1"
     },
     {
       "event_id": "3bda297b51104eabf24efdd5e7760345",
@@ -347,15 +362,16 @@
       "kickoff_local": "2026-12-08 23:00",
       "kickoff_hour": 23,
       "message_id": null,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": true,
       "pick": {
         "market": "spreads",
         "selection": "away",
         "line": 1.0,
         "odd": 2.06,
         "reasoning": "Уотфорд имеет 100% успех в последних прогнозах, а спред +1.0 дает шанс даже при узкой победе хозяев; поэтому ставка на аутсайдера с форой +1.0 выглядит наиболее надёжной."
-      }
+      },
+      "final_score": "3:3"
     },
     {
       "event_id": "2d1a4524f5a01ba0fc111de996203378",
@@ -369,15 +385,16 @@
       "kickoff_local": "2026-12-08 23:00",
       "kickoff_hour": 23,
       "message_id": null,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": true,
       "pick": {
         "market": "totals",
         "selection": "under",
         "line": 3.5,
         "odd": 1.57,
         "reasoning": "Низкий коэффициент 1.57 на тотал ниже 3.5 указывает на высокую вероятность небольшого количества голов, поэтому это наиболее проходимый вариант."
-      }
+      },
+      "final_score": "0:2"
     }
   ]
 }
