@@ -2,7 +2,8 @@
   "date": "2026-12-10",
   "generated_at": "2026-12-10T09:06:53.515554+03:00",
   "posted_batches": [
-    "morning"
+    "morning",
+    "evening"
   ],
   "matches": [
     {
@@ -16,7 +17,7 @@
       "away_ru": "СК Штурм Грац",
       "kickoff_local": "2026-12-10 20:45",
       "kickoff_hour": 20,
-      "message_id": null,
+      "message_id": 797,
       "result_checked": true,
       "correct": null,
       "pick": {
@@ -26,7 +27,8 @@
         "odd": 1.62,
         "reasoning": "АЗ Алкмаар играет дома против аутсайдера, их шансы выиграть с разницей минимум в один мяч высоки, коэффициент спреда 1.62 подтверждает надёжность."
       },
-      "final_score": "1:0"
+      "final_score": "1:0",
+      "has_photo": true
     },
     {
       "event_id": "62756acb4634f1b47e135cca1ca7f96e",
@@ -39,7 +41,7 @@
       "away_ru": "ТСГ Хоффенхайм",
       "kickoff_local": "2026-12-10 20:45",
       "kickoff_hour": 20,
-      "message_id": null,
+      "message_id": 798,
       "result_checked": true,
       "correct": false,
       "pick": {
@@ -49,7 +51,8 @@
         "odd": 2.0,
         "reasoning": "Учитывая 100% успех прошлых прогнозов на Андерлехт и более выгодные коэффициенты на форту 0.0, ставка на победу хозяев выглядит наиболее вероятной."
       },
-      "final_score": "1:4"
+      "final_score": "1:4",
+      "has_photo": true
     },
     {
       "event_id": "2e5ea90c709ce99730ba75eede871274",
@@ -62,7 +65,7 @@
       "away_ru": "Селта Виго",
       "kickoff_local": "2026-12-10 20:45",
       "kickoff_hour": 20,
-      "message_id": null,
+      "message_id": 799,
       "result_checked": true,
       "correct": null,
       "pick": {
@@ -72,7 +75,8 @@
         "odd": 1.74,
         "reasoning": "Марсель играет дома, коэффициент на победу без ничьи 1.74, а наша статистика показывает 4 из 6 успешных прогнозов, что делает эту ставку наиболее вероятной."
       },
-      "final_score": "1:1"
+      "final_score": "1:1",
+      "has_photo": true
     },
     {
       "event_id": "b6223a8630a2bb549b8b0b92db3a673d",
@@ -85,7 +89,7 @@
       "away_ru": "Селтик",
       "kickoff_local": "2026-12-10 20:45",
       "kickoff_hour": 20,
-      "message_id": null,
+      "message_id": 800,
       "result_checked": true,
       "correct": false,
       "pick": {
@@ -95,7 +99,8 @@
         "odd": 2.3,
         "reasoning": "У Омония ФК отличные прошлые прогнозы (100% успех) и более выгодный коэффициент на нулевую фору (2.3) по сравнению с прямой победой, что делает эту ставку наиболее вероятной."
       },
-      "final_score": "2:3"
+      "final_score": "2:3",
+      "has_photo": true
     },
     {
       "event_id": "7a3ee787c3b9e721e3198a75f1c73f6c",
@@ -108,7 +113,7 @@
       "away_ru": "Кристал Пэлас",
       "kickoff_local": "2026-12-10 20:45",
       "kickoff_hour": 20,
-      "message_id": null,
+      "message_id": 801,
       "result_checked": true,
       "correct": false,
       "pick": {
@@ -118,7 +123,8 @@
         "odd": 2.08,
         "reasoning": "Кристал Пэлас фаворит, вероятность победы с разницей более 1 гола выше, коэффициент 2.08 отражает это."
       },
-      "final_score": "2:2"
+      "final_score": "2:2",
+      "has_photo": true
     },
     {
       "event_id": "8db8757f07e81f9737b3023f4f23a6c7",
@@ -131,7 +137,7 @@
       "away_ru": "Динамо Загреб",
       "kickoff_local": "2026-12-10 20:45",
       "kickoff_hour": 20,
-      "message_id": null,
+      "message_id": 802,
       "result_checked": true,
       "correct": true,
       "pick": {
@@ -141,7 +147,8 @@
         "odd": 1.75,
         "reasoning": "Ренн играет дома, коэффициент 1.75, команда имеет 60% успех в прошлых прогнозах, а у Динамо низкая статистика, поэтому победа хозяев наиболее вероятна."
       },
-      "final_score": "2:1"
+      "final_score": "2:1",
+      "has_photo": true
     },
     {
       "event_id": "edbdd61fe8779811320eb3fccbaa7c04",
@@ -154,7 +161,7 @@
       "away_ru": "НЭC Наймеген",
       "kickoff_local": "2026-12-10 20:45",
       "kickoff_hour": 20,
-      "message_id": null,
+      "message_id": 803,
       "result_checked": true,
       "correct": false,
       "pick": {
@@ -164,7 +171,8 @@
         "odd": 1.94,
         "reasoning": "НЭC Наймеген явный фаворит, а ставка на форту -1.25 имеет более высокую вероятность выигрыша, чем прямой исход, при приемлемом коэффициенте."
       },
-      "final_score": "2:3"
+      "final_score": "2:3",
+      "has_photo": true
     },
     {
       "event_id": "0a39ca511dc2a00eddcfdbdef9235655",
@@ -177,7 +185,7 @@
       "away_ru": "Ювентус",
       "kickoff_local": "2026-12-10 20:45",
       "kickoff_hour": 20,
-      "message_id": null,
+      "message_id": 804,
       "result_checked": true,
       "correct": true,
       "pick": {
@@ -187,7 +195,8 @@
         "odd": 1.78,
         "reasoning": "Ювентус значительно сильнее хозяина, вероятность победы с разницей более 1.5 гола высока, коэффициент 1.78"
       },
-      "final_score": "1:5"
+      "final_score": "1:5",
+      "has_photo": true
     },
     {
       "event_id": "d53edd76832cb10e01dc73412241d3f4",
@@ -200,7 +209,7 @@
       "away_ru": "Олимпиакос Пирей",
       "kickoff_local": "2026-12-10 20:45",
       "kickoff_hour": 20,
-      "message_id": null,
+      "message_id": 805,
       "result_checked": true,
       "correct": true,
       "pick": {
@@ -210,7 +219,8 @@
         "odd": 1.6,
         "reasoning": "Фора +1.5 для хозяина имеет низкий коэффициент 1.6, что указывает на высокую вероятность, а победа Олимпиакоса ожидается с разницей более одного гола, поэтому ставка на победу хозяина с форой выглядит наиболее надёжной."
       },
-      "final_score": "1:1"
+      "final_score": "1:1",
+      "has_photo": true
     },
     {
       "event_id": "53e8fe5cddc0274fa5b093aa1c31b239",
@@ -223,7 +233,7 @@
       "away_ru": "Сандерленд",
       "kickoff_local": "2026-12-10 23:00",
       "kickoff_hour": 23,
-      "message_id": null,
+      "message_id": 806,
       "result_checked": false,
       "correct": null,
       "pick": {
@@ -232,7 +242,8 @@
         "line": 0.0,
         "odd": 3.15,
         "reasoning": "Сандерленд имеет более высокий процент успешных прогнозов, а ставка с нулевой форой возвращает ставку при ничье и выплачивает 3.15 при победе."
-      }
+      },
+      "has_photo": true
     },
     {
       "event_id": "125a811d4892638eccd0ef01051664c9",
@@ -245,7 +256,7 @@
       "away_ru": "Бешикташ ДжК",
       "kickoff_local": "2026-12-10 23:00",
       "kickoff_hour": 23,
-      "message_id": null,
+      "message_id": 807,
       "result_checked": false,
       "correct": null,
       "pick": {
@@ -254,7 +265,8 @@
         "line": -1.5,
         "odd": 2.19,
         "reasoning": "У Байера сильный атакующий потенциал, а коэффициент -1.5 (2.19) указывает на уверенность в победе с разницей минимум в два мяча, что подтверждается хорошей статистикой прошлых прогнозов."
-      }
+      },
+      "has_photo": true
     },
     {
       "event_id": "1d860010d70f018a5ea87b50f00d44de",
@@ -267,7 +279,7 @@
       "away_ru": "ОФИ Крит",
       "kickoff_local": "2026-12-10 23:00",
       "kickoff_hour": 23,
-      "message_id": null,
+      "message_id": 808,
       "result_checked": false,
       "correct": null,
       "pick": {
@@ -276,7 +288,8 @@
         "line": -2.5,
         "odd": 1.94,
         "reasoning": "Бенфика играет дома против слабого соперника и имеет высокий шанс выиграть с разницей более 2.5 гола, коэффициент 1.94 отражает реальную вероятность."
-      }
+      },
+      "has_photo": true
     },
     {
       "event_id": "d62405187df08a62c8248b1e99618f92",
@@ -289,7 +302,7 @@
       "away_ru": "Виктория Пльзень",
       "kickoff_local": "2026-12-10 23:00",
       "kickoff_hour": 23,
-      "message_id": null,
+      "message_id": 809,
       "result_checked": false,
       "correct": null,
       "pick": {
@@ -298,7 +311,8 @@
         "line": -1.5,
         "odd": 1.75,
         "reasoning": "Борнмут играет дома и имеет хорошие шансы выиграть с разницей минимум в два гола, коэффициент 1.75, что делает ставку более надёжной, чем аутсайдер или ничья."
-      }
+      },
+      "has_photo": true
     },
     {
       "event_id": "6c9201a6b009c1ef18018ccbaf9c8e58",
@@ -311,7 +325,7 @@
       "away_ru": "Ференцварош ТС",
       "kickoff_local": "2026-12-10 23:00",
       "kickoff_hour": 23,
-      "message_id": null,
+      "message_id": 810,
       "result_checked": false,
       "correct": null,
       "pick": {
@@ -320,7 +334,8 @@
         "line": 2.5,
         "odd": 1.76,
         "reasoning": "Самый низкий коэффициент среди всех доступных – Over 2.5 (1.76), что указывает на наибольшую вероятность исхода."
-      }
+      },
+      "has_photo": true
     },
     {
       "event_id": "6e75fd0183488ce2a880e4f6d750f38a",
@@ -333,7 +348,7 @@
       "away_ru": "Лиллесстрём",
       "kickoff_local": "2026-12-10 23:00",
       "kickoff_hour": 23,
-      "message_id": null,
+      "message_id": 811,
       "result_checked": false,
       "correct": null,
       "pick": {
@@ -342,7 +357,8 @@
         "line": 1.5,
         "odd": 1.39,
         "reasoning": "Левски является фаворитом, но победа с разницей более 1 гола маловероятна; ставка на форту Lillestrom +1.5 (не проиграть более чем на 1 гол) имеет более низкий коэффициент и лучше шансы."
-      }
+      },
+      "has_photo": true
     },
     {
       "event_id": "41c7087b2fc732932a7f4fb1fbe9c949",
@@ -355,7 +371,7 @@
       "away_ru": "Юнион Сен-Жиллез",
       "kickoff_local": "2026-12-10 23:00",
       "kickoff_hour": 23,
-      "message_id": null,
+      "message_id": 812,
       "result_checked": false,
       "correct": null,
       "pick": {
@@ -364,7 +380,8 @@
         "line": 0.0,
         "odd": 1.8,
         "reasoning": "Лион играет дома, имеет более высокие шансы победы; ставка на форту 0.0 снижает риск, коэффициент 1.8 и хорошая статистика прогнозов."
-      }
+      },
+      "has_photo": true
     },
     {
       "event_id": "e0e928315b7daa85f25d40219a120598",
@@ -377,7 +394,7 @@
       "away_ru": "Торренсе",
       "kickoff_local": "2026-12-10 23:00",
       "kickoff_hour": 23,
-      "message_id": null,
+      "message_id": 813,
       "result_checked": false,
       "correct": null,
       "pick": {
@@ -386,7 +403,8 @@
         "line": -2.5,
         "odd": 2.04,
         "reasoning": "Real Sociedad явно сильнее, их прогнозы успешны (4 из 6), а фора -2.5 с коэффициентом 2.04 выглядит наиболее вероятной"
-      }
+      },
+      "has_photo": true
     },
     {
       "event_id": "ab3c975c1f43f7ba6b479dc06b2d2394",
@@ -399,7 +417,7 @@
       "away_ru": "Спарта Праг",
       "kickoff_local": "2026-12-10 23:00",
       "kickoff_hour": 23,
-      "message_id": null,
+      "message_id": 814,
       "result_checked": false,
       "correct": null,
       "pick": {
@@ -408,7 +426,8 @@
         "line": 0.0,
         "odd": 1.52,
         "reasoning": "Сальцбург явно фаворит, коэффициент 0.0 в форте 1.52 указывает на высокую вероятность победы, что подтверждается и историей прогнозов."
-      }
+      },
+      "has_photo": true
     }
   ]
 }
