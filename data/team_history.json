@@ -100,14 +100,14 @@
     true
   ],
   "Real Madrid": [
-    true,
     false,
     false,
     true,
     true,
     false,
     true,
-    false
+    false,
+    true
   ],
   "Málaga": [
     true,
@@ -119,7 +119,8 @@
     false,
     true,
     true,
-    false
+    false,
+    true
   ],
   "Le Mans FC": [
     true,
@@ -183,6 +184,7 @@
     false,
     true,
     true,
+    true,
     true
   ],
   "Lazio": [
@@ -219,7 +221,8 @@
     true,
     false,
     false,
-    false
+    false,
+    true
   ],
   "Hamburger SV": [
     true,
@@ -243,7 +246,8 @@
     true,
     true,
     true,
-    false
+    false,
+    true
   ],
   "Seattle Sounders FC": [
     true,
@@ -317,13 +321,13 @@
   ],
   "Arsenal": [
     true,
-    true,
     false,
     false,
     false,
     false,
     false,
-    false
+    false,
+    true
   ],
   "Barcelona": [
     false,
@@ -400,6 +404,7 @@
     false,
     true,
     true,
+    true,
     true
   ],
   "Blackburn Rovers": [
@@ -430,7 +435,8 @@
     true,
     true,
     false,
-    true
+    true,
+    false
   ],
   "Bristol City": [
     true,
@@ -438,7 +444,8 @@
     false,
     true,
     false,
-    true
+    true,
+    false
   ],
   "Portsmouth": [
     true,
@@ -446,12 +453,14 @@
     false,
     true,
     false,
+    false,
     false
   ],
   "Derby County": [
     true,
     false,
     true,
+    false,
     false
   ],
   "Swansea City": [
@@ -498,7 +507,8 @@
     false,
     true,
     false,
-    true
+    true,
+    false
   ],
   "Stoke City": [
     true,
@@ -506,7 +516,8 @@
     true,
     true,
     false,
-    false
+    false,
+    true
   ],
   "Norwich City": [
     true,
@@ -565,7 +576,8 @@
     true,
     false,
     true,
-    true
+    true,
+    false
   ],
   "Middlesbrough": [
     false,
@@ -611,14 +623,16 @@
     true,
     false,
     false,
-    true
+    true,
+    false
   ],
   "VfB Stuttgart": [
     false,
     true,
     false,
     true,
-    true
+    true,
+    false
   ],
   "1. FC Köln": [
     false,
@@ -718,6 +732,7 @@
   ],
   "TSG Hoffenheim": [
     true,
+    false,
     false
   ],
   "Borussia Monchengladbach": [
@@ -770,13 +785,15 @@
     true,
     false,
     false,
-    true
+    true,
+    false
   ],
   "RC Lens": [
     false,
     false,
     true,
-    true
+    true,
+    false
   ],
   "Lorient": [
     false,
@@ -1025,6 +1042,7 @@
     true,
     false,
     false,
+    false,
     false
   ],
   "Estac Troyes": [
@@ -1092,7 +1110,8 @@
     false,
     true,
     false,
-    false
+    false,
+    true
   ],
   "Stade Brestois 29": [
     false,
@@ -1197,7 +1216,8 @@
   ],
   "Anderlecht": [
     true,
-    true
+    true,
+    false
   ],
   "Celje": [
     false
@@ -1207,11 +1227,13 @@
   ],
   "Dinamo Zagreb": [
     false,
-    false
+    false,
+    true
   ],
   "Olympiakos Piraeus": [
     true,
-    false
+    false,
+    true
   ],
   "Jagiellonia": [
     true
@@ -1251,7 +1273,8 @@
   ],
   "Celtic": [
     false,
-    true
+    true,
+    false
   ],
   "Ferencvarosi TC": [
     false
@@ -1261,7 +1284,8 @@
   ],
   "NEC Nijmegen": [
     false,
-    true
+    true,
+    false
   ],
   "Plzen": [
     true
@@ -1635,6 +1659,7 @@
     true
   ],
   "Bodø/Glimt": [
+    false,
     false
   ],
   "Feyenoord": [
@@ -1642,22 +1667,26 @@
     false
   ],
   "LASK": [
+    true,
     true
   ],
   "ŠK Slovan Bratislava": [
+    true,
     true
   ],
   "AEK Athens": [
     false
   ],
   "Fenerbahce": [
-    false
+    false,
+    true
   ],
   "Slavia Praha": [
     false,
     false
   ],
   "PSV Eindhoven": [
+    true,
     true
   ],
   "Club Brugge": [
@@ -1665,7 +1694,8 @@
     true
   ],
   "Porto": [
-    true
+    true,
+    false
   ],
   "Viking FK": [
     true,
@@ -1688,13 +1718,15 @@
     true
   ],
   "Jagiellonia Białystok": [
-    true
+    true,
+    false
   ],
   "Viktoria Plzeň": [
     true
   ],
   "Omonoia FC": [
-    true
+    true,
+    false
   ],
   "Lech Poznań": [
     false
@@ -1706,10 +1738,12 @@
     false
   ],
   "FC Ararat-Armenia": [
-    true
+    true,
+    false
   ],
   "Hapoel Be'er Sheva": [
-    false
+    false,
+    true
   ],
   "OFI Crete": [
     false
@@ -1718,7 +1752,8 @@
     false
   ],
   "NK Celje": [
-    false
+    false,
+    true
   ],
   "Bristol Rovers": [
     false
@@ -1944,6 +1979,9 @@
     false
   ],
   "Sporting Lisbon": [
+    true
+  ],
+  "Shakhtar Donetsk": [
     true
   ]
 }

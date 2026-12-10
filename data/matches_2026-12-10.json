@@ -17,7 +17,7 @@
       "kickoff_local": "2026-12-10 20:45",
       "kickoff_hour": 20,
       "message_id": null,
-      "result_checked": false,
+      "result_checked": true,
       "correct": null,
       "pick": {
         "market": "spreads",
@@ -25,7 +25,8 @@
         "line": -1.0,
         "odd": 1.62,
         "reasoning": "АЗ Алкмаар играет дома против аутсайдера, их шансы выиграть с разницей минимум в один мяч высоки, коэффициент спреда 1.62 подтверждает надёжность."
-      }
+      },
+      "final_score": "1:0"
     },
     {
       "event_id": "62756acb4634f1b47e135cca1ca7f96e",
@@ -39,15 +40,16 @@
       "kickoff_local": "2026-12-10 20:45",
       "kickoff_hour": 20,
       "message_id": null,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": false,
       "pick": {
         "market": "spreads",
         "selection": "home",
         "line": 0.0,
         "odd": 2.0,
         "reasoning": "Учитывая 100% успех прошлых прогнозов на Андерлехт и более выгодные коэффициенты на форту 0.0, ставка на победу хозяев выглядит наиболее вероятной."
-      }
+      },
+      "final_score": "1:4"
     },
     {
       "event_id": "2e5ea90c709ce99730ba75eede871274",
@@ -61,7 +63,7 @@
       "kickoff_local": "2026-12-10 20:45",
       "kickoff_hour": 20,
       "message_id": null,
-      "result_checked": false,
+      "result_checked": true,
       "correct": null,
       "pick": {
         "market": "spreads",
@@ -69,7 +71,8 @@
         "line": 0.0,
         "odd": 1.74,
         "reasoning": "Марсель играет дома, коэффициент на победу без ничьи 1.74, а наша статистика показывает 4 из 6 успешных прогнозов, что делает эту ставку наиболее вероятной."
-      }
+      },
+      "final_score": "1:1"
     },
     {
       "event_id": "b6223a8630a2bb549b8b0b92db3a673d",
@@ -83,15 +86,16 @@
       "kickoff_local": "2026-12-10 20:45",
       "kickoff_hour": 20,
       "message_id": null,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": false,
       "pick": {
         "market": "spreads",
         "selection": "home",
         "line": 0.0,
         "odd": 2.3,
         "reasoning": "У Омония ФК отличные прошлые прогнозы (100% успех) и более выгодный коэффициент на нулевую фору (2.3) по сравнению с прямой победой, что делает эту ставку наиболее вероятной."
-      }
+      },
+      "final_score": "2:3"
     },
     {
       "event_id": "7a3ee787c3b9e721e3198a75f1c73f6c",
@@ -105,15 +109,16 @@
       "kickoff_local": "2026-12-10 20:45",
       "kickoff_hour": 20,
       "message_id": null,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": false,
       "pick": {
         "market": "spreads",
         "selection": "away",
         "line": -1.0,
         "odd": 2.08,
         "reasoning": "Кристал Пэлас фаворит, вероятность победы с разницей более 1 гола выше, коэффициент 2.08 отражает это."
-      }
+      },
+      "final_score": "2:2"
     },
     {
       "event_id": "8db8757f07e81f9737b3023f4f23a6c7",
@@ -127,15 +132,16 @@
       "kickoff_local": "2026-12-10 20:45",
       "kickoff_hour": 20,
       "message_id": null,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": true,
       "pick": {
         "market": "h2h",
         "selection": "home",
         "line": null,
         "odd": 1.75,
         "reasoning": "Ренн играет дома, коэффициент 1.75, команда имеет 60% успех в прошлых прогнозах, а у Динамо низкая статистика, поэтому победа хозяев наиболее вероятна."
-      }
+      },
+      "final_score": "2:1"
     },
     {
       "event_id": "edbdd61fe8779811320eb3fccbaa7c04",
@@ -149,15 +155,16 @@
       "kickoff_local": "2026-12-10 20:45",
       "kickoff_hour": 20,
       "message_id": null,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": false,
       "pick": {
         "market": "spreads",
         "selection": "away",
         "line": -1.25,
         "odd": 1.94,
         "reasoning": "НЭC Наймеген явный фаворит, а ставка на форту -1.25 имеет более высокую вероятность выигрыша, чем прямой исход, при приемлемом коэффициенте."
-      }
+      },
+      "final_score": "2:3"
     },
     {
       "event_id": "0a39ca511dc2a00eddcfdbdef9235655",
@@ -171,15 +178,16 @@
       "kickoff_local": "2026-12-10 20:45",
       "kickoff_hour": 20,
       "message_id": null,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": true,
       "pick": {
         "market": "spreads",
         "selection": "away",
         "line": -1.5,
         "odd": 1.78,
         "reasoning": "Ювентус значительно сильнее хозяина, вероятность победы с разницей более 1.5 гола высока, коэффициент 1.78"
-      }
+      },
+      "final_score": "1:5"
     },
     {
       "event_id": "d53edd76832cb10e01dc73412241d3f4",
@@ -193,15 +201,16 @@
       "kickoff_local": "2026-12-10 20:45",
       "kickoff_hour": 20,
       "message_id": null,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": true,
       "pick": {
         "market": "spreads",
         "selection": "home",
         "line": 1.5,
         "odd": 1.6,
         "reasoning": "Фора +1.5 для хозяина имеет низкий коэффициент 1.6, что указывает на высокую вероятность, а победа Олимпиакоса ожидается с разницей более одного гола, поэтому ставка на победу хозяина с форой выглядит наиболее надёжной."
-      }
+      },
+      "final_score": "1:1"
     },
     {
       "event_id": "53e8fe5cddc0274fa5b093aa1c31b239",

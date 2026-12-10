@@ -17,7 +17,7 @@
       "kickoff_local": "2026-12-09 20:45",
       "kickoff_hour": 20,
       "message_id": 782,
-      "result_checked": false,
+      "result_checked": true,
       "correct": null,
       "pick": {
         "market": "spreads",
@@ -26,7 +26,8 @@
         "odd": 1.97,
         "reasoning": "Учитывая домашнее преимущество Реал Бетис и более выгодный коэффициент на их форту 0.0 (1.97) по сравнению с прямой ставкой на победу, этот вариант выглядит наиболее вероятным."
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "0:0"
     },
     {
       "event_id": "02ef18ded1d7ed2c53c83802f1b260a4",
@@ -40,8 +41,8 @@
       "kickoff_local": "2026-12-09 20:45",
       "kickoff_hour": 20,
       "message_id": 783,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": true,
       "pick": {
         "market": "spreads",
         "selection": "away",
@@ -49,7 +50,8 @@
         "odd": 1.8,
         "reasoning": "Шахтер Донецк значительно сильнее, ожидается победа с разницей более 1.5 гола; коэффициент 1.8 указывает на хорошую вероятность."
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "0:3"
     },
     {
       "event_id": "bdd5511f130bf459ee4a74d191392b99",
@@ -63,8 +65,8 @@
       "kickoff_local": "2026-12-09 22:45",
       "kickoff_hour": 22,
       "message_id": 784,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": false,
       "pick": {
         "market": "spreads",
         "selection": "away",
@@ -72,7 +74,8 @@
         "odd": 1.95,
         "reasoning": "Бристоль Сити имеет более высокий процент успешных прогнозов (4/6) и более выгодный коэффициент на форту 0.0 (1.95), что делает эту ставку наиболее вероятной."
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "3:0"
     },
     {
       "event_id": "76c28d54d1a9c7270b272ca9de1889ac",
@@ -86,8 +89,8 @@
       "kickoff_local": "2026-12-09 22:45",
       "kickoff_hour": 22,
       "message_id": 785,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": true,
       "pick": {
         "market": "totals",
         "selection": "under",
@@ -95,7 +98,8 @@
         "odd": 1.64,
         "reasoning": "Низкие коэффициенты и высокая вероятность, а также успешность прогнозов по обеим командам указывают на то, что матч, скорее всего, завершится с суммарным количеством голов не более 2.5."
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "2:0"
     },
     {
       "event_id": "de1026d5bb95fdd396613d0fd3d06826",
@@ -109,8 +113,8 @@
       "kickoff_local": "2026-12-09 22:45",
       "kickoff_hour": 22,
       "message_id": 786,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": false,
       "pick": {
         "market": "spreads",
         "selection": "home",
@@ -118,7 +122,8 @@
         "odd": 1.95,
         "reasoning": "Престон Норт Энд имеет более высокий показатель успешных прогнозов (3 из 4) и коэффициент на форту 0.0 (1.95) предлагает более надёжный вариант, чем победа аутсайдера или ничья."
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "0:1"
     },
     {
       "event_id": "90941f0ac4b961cf3e119d5dce65ccfa",
@@ -132,8 +137,8 @@
       "kickoff_local": "2026-12-09 23:00",
       "kickoff_hour": 23,
       "message_id": 787,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": true,
       "pick": {
         "market": "totals",
         "selection": "over",
@@ -141,7 +146,8 @@
         "odd": 1.62,
         "reasoning": "Обе команды обладают сильным атакующим потенциалом, поэтому вероятность более 2.5 голов в матче высока."
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "2:4"
     },
     {
       "event_id": "30e99708798a975dc6d3c7ae8f72062f",
@@ -155,8 +161,8 @@
       "kickoff_local": "2026-12-09 23:00",
       "kickoff_hour": 23,
       "message_id": 788,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": true,
       "pick": {
         "market": "spreads",
         "selection": "home",
@@ -164,7 +170,8 @@
         "odd": 1.45,
         "reasoning": "ПСВ играет дома и получает фору +1.5, что дает высокую вероятность не проиграть более чем в 1 голе; коэффициент 1.45 подтверждает эту надежность."
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "1:1"
     },
     {
       "event_id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
@@ -178,8 +185,8 @@
       "kickoff_local": "2026-12-09 23:00",
       "kickoff_hour": 23,
       "message_id": 789,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": false,
       "pick": {
         "market": "spreads",
         "selection": "away",
@@ -187,7 +194,8 @@
         "odd": 1.56,
         "reasoning": "Коэффициент 1.56 указывает на высокую вероятность, что гостевая команда не проиграет более чем с разницей в полголовы; спред обычно надёжнее, чем прямой исход."
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "4:0"
     },
     {
       "event_id": "035ff956c73ea2a9700fef5aaa880268",
@@ -201,8 +209,8 @@
       "kickoff_local": "2026-12-09 23:00",
       "kickoff_hour": 23,
       "message_id": 790,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": true,
       "pick": {
         "market": "spreads",
         "selection": "home",
@@ -210,7 +218,8 @@
         "odd": 1.58,
         "reasoning": "Коэффициент 1.58 у форы +0.5 на Дортмунд указывает на высокую вероятность, а исторический успех прогнозов делает ставку на победу хозяев с небольшим преимуществом более надёжной."
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "2:1"
     },
     {
       "event_id": "1acb765b628f5ee04071df556d5fe842",
@@ -224,8 +233,8 @@
       "kickoff_local": "2026-12-09 23:00",
       "kickoff_hour": 23,
       "message_id": 791,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": true,
       "pick": {
         "market": "spreads",
         "selection": "home",
@@ -233,7 +242,8 @@
         "odd": 1.64,
         "reasoning": "У ЛАСК хороший домашний рекорд и в прошлых прогнозах команда оправдывала ставки, а форой +0.5 покрывается даже ничья, что повышает вероятность."
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "2:2"
     },
     {
       "event_id": "2de9daab886f1298c62e23c7439b5a81",
@@ -247,8 +257,8 @@
       "kickoff_local": "2026-12-09 23:00",
       "kickoff_hour": 23,
       "message_id": 792,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": false,
       "pick": {
         "market": "spreads",
         "selection": "home",
@@ -256,7 +266,8 @@
         "odd": 2.04,
         "reasoning": "У команды ВФБ Штутгарт более высокая точность прошлых прогнозов (60%) и коэффициент спреда 2.04, что делает ставку на победу с форой -0.5 наиболее вероятной."
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "0:1"
     },
     {
       "event_id": "d4ac366d8f949adc772695474ea5487e",
@@ -270,8 +281,8 @@
       "kickoff_local": "2026-12-09 23:00",
       "kickoff_hour": 23,
       "message_id": 793,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": false,
       "pick": {
         "market": "spreads",
         "selection": "home",
@@ -279,7 +290,8 @@
         "odd": 2.64,
         "reasoning": "Ливерпуль играет дома, а коэффициент на победу с форой -1.5 (2.64) указывает на уверенный перевес; команда показывает хорошую форму и наши прошлые прогнозы на неё были успешны."
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "1:2"
     },
     {
       "event_id": "2135c982bba3ab1c80689ae647fdd117",
@@ -293,8 +305,8 @@
       "kickoff_local": "2026-12-09 23:00",
       "kickoff_hour": 23,
       "message_id": 794,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": false,
       "pick": {
         "market": "totals",
         "selection": "over",
@@ -302,7 +314,8 @@
         "odd": 1.45,
         "reasoning": "Низкие коэффициенты на тотал >2.5 (1.45) указывают на высокую вероятность матча с более чем 2.5 голами, что делает эту ставку наиболее проходимой."
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "1:1"
     }
   ]
 }

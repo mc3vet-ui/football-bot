@@ -261,5 +261,17 @@
     "incorrect": 7,
     "push": 1,
     "balance": -130.0
+  },
+  "2026-12-10": {
+    "correct": 3,
+    "incorrect": 4,
+    "push": 2,
+    "balance": -1870.0
+  },
+  "2026-12-09": {
+    "correct": 6,
+    "incorrect": 6,
+    "push": 1,
+    "balance": -2270.0
   }
 }
