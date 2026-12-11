@@ -2,7 +2,8 @@
   "date": "2026-12-11",
   "generated_at": "2026-12-11T08:26:30.896151+03:00",
   "posted_batches": [
-    "morning"
+    "morning",
+    "evening"
   ],
   "matches": [
     {
@@ -16,7 +17,7 @@
       "away_ru": "Фрозиноне",
       "kickoff_local": "2026-12-11 22:45",
       "kickoff_hour": 22,
-      "message_id": null,
+      "message_id": 817,
       "result_checked": false,
       "correct": null,
       "pick": {
@@ -25,7 +26,8 @@
         "line": -0.25,
         "odd": 1.96,
         "reasoning": "У Фросиноне более высокий процент успешных прогнозов (60% против 33% у Удинезе) и коэффициент на форту -0.25 (1.96) выглядит более вероятным, чем победа в матче."
-      }
+      },
+      "has_photo": true
     },
     {
       "event_id": "47bfe91f9fbf172b58a05ba2416f2f32",
@@ -38,7 +40,7 @@
       "away_ru": "Севилья",
       "kickoff_local": "2026-12-11 23:00",
       "kickoff_hour": 23,
-      "message_id": null,
+      "message_id": 818,
       "result_checked": false,
       "correct": null,
       "pick": {
@@ -47,7 +49,8 @@
         "line": -0.5,
         "odd": 1.97,
         "reasoning": "Севилья имеет высокий процент успешных прогнозов (5/6) и коэффициент на фору -0.5 (1.97) указывает на победу минимум с разницей в один мяч, что наиболее вероятно."
-      }
+      },
+      "has_photo": true
     }
   ]
 }
