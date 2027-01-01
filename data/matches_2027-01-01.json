@@ -1,0 +1,55 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T22:31:57.061125+03:00",
+  "posted_batches": [
+    "evening"
+  ],
+  "matches": [
+    {
+      "event_id": "034a89f890744ec2a0a8d455e3990c1f",
+      "sport_key": "soccer_efl_champ",
+      "source": "odds_api",
+      "league": "Чемпионшип",
+      "home": "Burnley",
+      "away": "Sheffield United",
+      "home_ru": "Бернли",
+      "away_ru": "Шеффилд Юнайтед",
+      "kickoff_local": "2027-01-01 20:30",
+      "kickoff_hour": 20,
+      "message_id": 825,
+      "result_checked": false,
+      "correct": null,
+      "pick": {
+        "market": "spreads",
+        "selection": "away",
+        "line": 2.0,
+        "odd": 1.83,
+        "reasoning": "У Шеффилд Юнайтед хорошие прогнозы (5/6) и их форой +2.0 (коэффициент 1.83) более вероятен исход, чем победа Бернли с форой -2"
+      },
+      "has_photo": true
+    },
+    {
+      "event_id": "13207f9928ae7f8b9c7649a7cd22d9db",
+      "sport_key": "soccer_epl",
+      "source": "odds_api",
+      "league": "АПЛ",
+      "home": "Leeds United",
+      "away": "Everton",
+      "home_ru": "Лидс Юнайтед",
+      "away_ru": "Эвертон",
+      "kickoff_local": "2027-01-01 23:00",
+      "kickoff_hour": 23,
+      "message_id": 826,
+      "result_checked": false,
+      "correct": null,
+      "pick": {
+        "market": "spreads",
+        "selection": "home",
+        "line": -0.5,
+        "odd": 1.84,
+        "reasoning": "Лидс Юнайтед играет дома, коэффициент на победу с форой -0.5 самый низкий, что указывает на наибольшую вероятность исхода."
+      },
+      "has_photo": true
+    }
+  ]
+}
