@@ -2,7 +2,8 @@
   "date": "2027-01-02",
   "generated_at": "2027-01-02T14:54:04.264425+03:00",
   "posted_batches": [
-    "morning"
+    "morning",
+    "evening"
   ],
   "matches": [
     {
@@ -259,7 +260,7 @@
       "away_ru": "Марсель",
       "kickoff_local": "2027-01-02 19:00",
       "kickoff_hour": 19,
-      "message_id": null,
+      "message_id": 831,
       "result_checked": false,
       "correct": null,
       "pick": {
@@ -268,7 +269,8 @@
         "line": 0.0,
         "odd": 1.81,
         "reasoning": "У Марселя более высокая успешность прошлых прогнозов (4 из 6) и коэффициент на форту 0.0 (1.81) лучше, чем у Бреста, что делает ставку на победу гостя наиболее вероятной."
-      }
+      },
+      "has_photo": true
     },
     {
       "event_id": "548e3a827dcbe0ca258fc8b87c6cf651",
@@ -281,7 +283,7 @@
       "away_ru": "Фрозиноне",
       "kickoff_local": "2027-01-02 20:00",
       "kickoff_hour": 20,
-      "message_id": null,
+      "message_id": 832,
       "result_checked": false,
       "correct": null,
       "pick": {
@@ -290,7 +292,8 @@
         "line": 4.25,
         "odd": 1.9,
         "reasoning": "Фаворит дома сильно превосходит соперника, но в матчах с такой разницей обычно количество голов не превышает 4.25, поэтому более вероятен тотал ниже."
-      }
+      },
+      "has_photo": true
     },
     {
       "event_id": "abc1f8407d11fdad443f46c5e26ae3ed",
@@ -303,7 +306,7 @@
       "away_ru": "Астон Вилла",
       "kickoff_local": "2027-01-02 20:30",
       "kickoff_hour": 20,
-      "message_id": null,
+      "message_id": 833,
       "result_checked": false,
       "correct": null,
       "pick": {
@@ -312,7 +315,8 @@
         "line": -0.25,
         "odd": 1.89,
         "reasoning": "Борнмут играет дома, в последних прогнозах 4 из 5 были успешны, а форой -0.25 букмекеры считают их фаворитом, вероятность победы с разницей хотя бы в один гол высока."
-      }
+      },
+      "has_photo": true
     },
     {
       "event_id": "34def6f4750119856258d02831d6c9ea",
@@ -325,7 +329,7 @@
       "away_ru": "Осасуна",
       "kickoff_local": "2027-01-02 20:30",
       "kickoff_hour": 20,
-      "message_id": null,
+      "message_id": 834,
       "result_checked": false,
       "correct": null,
       "pick": {
@@ -334,7 +338,8 @@
         "line": null,
         "odd": 1.69,
         "reasoning": "Домашняя команда явный фаворит, коэффициент 1.69 и хорошие результаты прошлых прогнозов (66 % успеха) делают ставку на победу Реал Сосьедад наиболее вероятной."
-      }
+      },
+      "has_photo": true
     },
     {
       "event_id": "c56867f3f674ea9250a42bfb53903091",
@@ -347,7 +352,7 @@
       "away_ru": "Милан",
       "kickoff_local": "2027-01-02 22:45",
       "kickoff_hour": 22,
-      "message_id": null,
+      "message_id": 835,
       "result_checked": false,
       "correct": null,
       "pick": {
@@ -356,7 +361,8 @@
         "line": 0.5,
         "odd": 1.97,
         "reasoning": "Учитывая более успешные прошлые прогнозы на Монцу и более выгодный коэффициент на её фору +0.5, ставка на покрытие спреда выглядит наиболее надёжной."
-      }
+      },
+      "has_photo": true
     },
     {
       "event_id": "4702c08839779282168d2aa43c5574e3",
@@ -369,7 +375,7 @@
       "away_ru": "Барселона",
       "kickoff_local": "2027-01-02 23:00",
       "kickoff_hour": 23,
-      "message_id": null,
+      "message_id": 836,
       "result_checked": false,
       "correct": null,
       "pick": {
@@ -378,7 +384,8 @@
         "line": -2.5,
         "odd": 2.24,
         "reasoning": "Барселона значительно сильнее Эспаньола и обычно выигрывает с разницей более 2 голов, коэффициент 2.24 отражает эту вероятность."
-      }
+      },
+      "has_photo": true
     },
     {
       "event_id": "21f498137d04d93d35bf418f2a99467a",
@@ -391,7 +398,7 @@
       "away_ru": "Ницца",
       "kickoff_local": "2027-01-02 23:00",
       "kickoff_hour": 23,
-      "message_id": null,
+      "message_id": 837,
       "result_checked": false,
       "correct": null,
       "pick": {
@@ -400,7 +407,8 @@
         "line": 0.5,
         "odd": 1.83,
         "reasoning": "Учитывая более высокий процент успешных прогнозов на Ниццу (3 из 5) и более низкий коэффициент на фору +0.5, ставка на победу Ниццы с форой +0.5 выглядит наиболее вероятной."
-      }
+      },
+      "has_photo": true
     },
     {
       "event_id": "4090dc4cb10ca182aaeceebaf1ec4eea",
@@ -413,7 +421,7 @@
       "away_ru": "Анже",
       "kickoff_local": "2027-01-02 23:00",
       "kickoff_hour": 23,
-      "message_id": null,
+      "message_id": 838,
       "result_checked": false,
       "correct": null,
       "pick": {
@@ -422,7 +430,8 @@
         "line": 2.75,
         "odd": 1.81,
         "reasoning": "Тулуза играет дома и является фаворитом, ожидается открытая игра с более чем 2.75 голами, что подтверждается коэффициентом 1.81."
-      }
+      },
+      "has_photo": true
     },
     {
       "event_id": "8f6ffa84b862696e58ac925c172d29dc",
@@ -435,7 +444,7 @@
       "away_ru": "Оксер",
       "kickoff_local": "2027-01-02 23:00",
       "kickoff_hour": 23,
-      "message_id": null,
+      "message_id": 839,
       "result_checked": false,
       "correct": null,
       "pick": {
@@ -444,7 +453,8 @@
         "line": 0.75,
         "odd": 2.07,
         "reasoning": "У Auxerre более высокая точность прошлых прогнозов (3 из 5) и ставка с форой +0.75 дает им небольшое преимущество, что делает эту ставку более вероятной."
-      }
+      },
+      "has_photo": true
     },
     {
       "event_id": "906346f7b6b9a79b8e1995cdcbfc8120",
@@ -457,7 +467,7 @@
       "away_ru": "Ренн",
       "kickoff_local": "2027-01-02 23:00",
       "kickoff_hour": 23,
-      "message_id": null,
+      "message_id": 840,
       "result_checked": false,
       "correct": null,
       "pick": {
@@ -466,7 +476,8 @@
         "line": 0.5,
         "odd": 1.92,
         "reasoning": "Тройес получает фору +0.5 с коэффициентом 1.92, что указывает на более высокую вероятность хотя бы ничьи для хозяина. Спреды обычно надёжнее, чем ставка на победу аутсайдера или ничью."
-      }
+      },
+      "has_photo": true
     }
   ]
 }
