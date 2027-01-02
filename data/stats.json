@@ -273,5 +273,11 @@
     "incorrect": 6,
     "push": 1,
     "balance": -2270.0
+  },
+  "2027-01-01": {
+    "correct": 1,
+    "incorrect": 0,
+    "push": 1,
+    "balance": 840.0
   }
 }

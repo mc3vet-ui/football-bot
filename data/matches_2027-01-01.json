@@ -17,7 +17,7 @@
       "kickoff_local": "2027-01-01 20:30",
       "kickoff_hour": 20,
       "message_id": 825,
-      "result_checked": false,
+      "result_checked": true,
       "correct": null,
       "pick": {
         "market": "spreads",
@@ -26,7 +26,8 @@
         "odd": 1.83,
         "reasoning": "У Шеффилд Юнайтед хорошие прогнозы (5/6) и их форой +2.0 (коэффициент 1.83) более вероятен исход, чем победа Бернли с форой -2"
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "4:2"
     },
     {
       "event_id": "13207f9928ae7f8b9c7649a7cd22d9db",
@@ -40,8 +41,8 @@
       "kickoff_local": "2027-01-01 23:00",
       "kickoff_hour": 23,
       "message_id": 826,
-      "result_checked": false,
-      "correct": null,
+      "result_checked": true,
+      "correct": true,
       "pick": {
         "market": "spreads",
         "selection": "home",
@@ -49,7 +50,8 @@
         "odd": 1.84,
         "reasoning": "Лидс Юнайтед играет дома, коэффициент на победу с форой -0.5 самый низкий, что указывает на наибольшую вероятность исхода."
       },
-      "has_photo": true
+      "has_photo": true,
+      "final_score": "3:1"
     }
   ]
 }

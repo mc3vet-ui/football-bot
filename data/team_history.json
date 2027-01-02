@@ -1359,6 +1359,7 @@
     true,
     false,
     false,
+    true,
     true
   ],
   "Ipswich": [
@@ -1627,7 +1628,8 @@
   "Leeds United": [
     false,
     false,
-    false
+    false,
+    true
   ],
   "Alavés": [
     true,
